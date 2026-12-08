@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="dg" viewBox="0 0 800 530" role="img" aria-labelledby="dg18-t dg18-d" font-family="Inter, Helvetica Neue, Arial, sans-serif">
+<title id="dg18-t">Temporal bias: Searches for pandemic, 2016–2024</title>
+<desc id="dg18-d">The search index stays between 5 and 7 from 2016 to 2019, jumps to 100 in 2020, falls to 82 in 2021, and reaches 11 in 2024. Values are illustrative.</desc>
+<text x="0" y="30" font-size="22" font-weight="700" fill="#000000" text-anchor="start">Archive catalog searches for “pandemic”</text>
+<rect x="380.625" y="70" width="177.5" height="330" rx="0" fill="#F6EFE2"/>
+<text x="469.375" y="384" font-size="18" font-weight="700" fill="#8A6422" text-anchor="middle">Debate in 2020–21</text>
+<line x1="70" y1="400.0" x2="780" y2="400.0" stroke="#9AA5AF" stroke-width="2" stroke-linecap="round"/>
+<text x="58" y="406.0" font-size="16" font-weight="400" fill="#5F6B76" text-anchor="end">0</text>
+<line x1="70" y1="240.0" x2="780" y2="240.0" stroke="#EEF1F4" stroke-width="2" stroke-linecap="round"/>
+<text x="58" y="246.0" font-size="16" font-weight="400" fill="#5F6B76" text-anchor="end">50</text>
+<line x1="70" y1="80.0" x2="780" y2="80.0" stroke="#EEF1F4" stroke-width="2" stroke-linecap="round"/>
+<text x="58" y="86.0" font-size="16" font-weight="400" fill="#5F6B76" text-anchor="end">100</text>
+<path d="M70.0,384.0 L158.8,384.0 L247.5,380.8 L336.2,377.6 L425.0,80.0 L513.8,137.6 L602.5,284.8 L691.2,345.6 L780.0,364.8" fill="none" stroke="#B58A3A" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="70.0" cy="384.0" r="6" fill="#B58A3A" stroke="#FFFFFF" stroke-width="2"/>
+<text x="70.0" y="430" font-size="16" font-weight="400" fill="#5F6B76" text-anchor="middle">2016</text>
+<circle cx="158.8" cy="384.0" r="6" fill="#B58A3A" stroke="#FFFFFF" stroke-width="2"/>
+<text x="158.75" y="430" font-size="16" font-weight="400" fill="#5F6B76" text-anchor="middle">2017</text>
+<circle cx="247.5" cy="380.8" r="6" fill="#B58A3A" stroke="#FFFFFF" stroke-width="2"/>
+<text x="247.5" y="430" font-size="16" font-weight="400" fill="#5F6B76" text-anchor="middle">2018</text>
+<circle cx="336.2" cy="377.6" r="6" fill="#B58A3A" stroke="#FFFFFF" stroke-width="2"/>
+<text x="336.25" y="430" font-size="16" font-weight="400" fill="#5F6B76" text-anchor="middle">2019</text>
+<circle cx="425.0" cy="80.0" r="6" fill="#B58A3A" stroke="#FFFFFF" stroke-width="2"/>
+<text x="425.0" y="430" font-size="16" font-weight="400" fill="#5F6B76" text-anchor="middle">2020</text>
+<circle cx="513.8" cy="137.6" r="6" fill="#B58A3A" stroke="#FFFFFF" stroke-width="2"/>
+<text x="513.75" y="430" font-size="16" font-weight="400" fill="#5F6B76" text-anchor="middle">2021</text>
+<circle cx="602.5" cy="284.8" r="6" fill="#B58A3A" stroke="#FFFFFF" stroke-width="2"/>
+<text x="602.5" y="430" font-size="16" font-weight="400" fill="#5F6B76" text-anchor="middle">2022</text>
+<circle cx="691.2" cy="345.6" r="6" fill="#B58A3A" stroke="#FFFFFF" stroke-width="2"/>
+<text x="691.25" y="430" font-size="16" font-weight="400" fill="#5F6B76" text-anchor="middle">2023</text>
+<circle cx="780.0" cy="364.8" r="6" fill="#B58A3A" stroke="#FFFFFF" stroke-width="2"/>
+<text x="780.0" y="430" font-size="16" font-weight="400" fill="#5F6B76" text-anchor="middle">2024</text>
+<text x="0" y="476" font-size="16" font-weight="400" fill="#5F6B76" text-anchor="start">Index, maximum = 100 · illustrative figures</text>
+<text x="0" y="516" font-size="24" font-weight="400" text-anchor="start"><tspan fill="#8A6422" font-weight="700">Peaks</tspan><tspan fill="#24303A" font-weight="400"> reflect debates, not holdings.</tspan></text>
+</svg>

@@ -1,4 +1,5 @@
 ---
+alternate-page: ../../en/hands-on/case-studies/index.html
 title: Fallbeispiele
 description: Fünf Fallkarten für Gruppen ohne eigenes Beispiel. Jede Karte steht für einen anderen Problemtyp.
 ---

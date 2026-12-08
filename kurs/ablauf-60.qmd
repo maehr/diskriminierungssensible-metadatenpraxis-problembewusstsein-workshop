@@ -1,4 +1,5 @@
 ---
+alternate-page: ../en/workshop/agenda-60.html
 title: Ablauf 60 Minuten
 description: Das Kurzformat des Workshops mit reduziertem Input und priorisierten Leitfragen.
 ---

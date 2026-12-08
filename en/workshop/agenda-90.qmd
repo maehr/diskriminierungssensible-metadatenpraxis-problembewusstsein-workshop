@@ -1,0 +1,53 @@
+---
+alternate-page: ../../kurs/ablauf-90.html
+title: 90-minute agenda
+description: An extended workshop in which participants try out a proposed change.
+---
+
+Follow the [75-minute agenda](agenda-75.qmd). Use the extra time for practical work. After the audit, each group tries at least one proposed change on its example.
+
+## Schedule
+
+| Time      | Activity                     | Purpose                                                    |
+| --------- | ---------------------------- | ---------------------------------------------------------- |
+| 0–5 min   | Opening and content note     | Set expectations and introduce the learning objective      |
+| 5–20 min  | Presentation                 | Establish a shared vocabulary                              |
+| 20–25 min | Introduce the metadata audit | Explain the task and group work                            |
+| 25–50 min | Group work                   | Analyze an example                                         |
+| 50–65 min | Try a change in groups       | Apply one option to the example                            |
+| 65–80 min | Present to the whole group   | Compare the original record, the change, and the rationale |
+| 80–87 min | Transfer activity            | Identify implications for participants’ own work           |
+| 87–90 min | Closing                      | Summarize the key message and share resources              |
+
+## Changes to the 75-minute agenda
+
+- **Presentation.** Use the 75-minute selection from the [slide guide](../input/slides.qmd#slide-guide).
+- **Practical work.** After the audit, ask each group to choose and try at least one option.
+- **Presentation of results.** Have participants compare the changes themselves as well as their findings.
+
+## Practical tasks
+
+Ask each group to choose at least one task:
+
+- Rewrite a description.
+- Revise subject headings.
+- Add contextual information.
+- Write a content note.
+- Document alternative terms.
+- Indicate uncertainty.
+- Propose an institutional rule.
+
+## Presentation
+
+With up to four groups, give each group at most three minutes, including questions. With more groups, choose a format based on the number of groups (see [Discussion with many groups](facilitation.qmd#many-groups)). Each presentation shows:
+
+::: {.schritte}
+
+1. The original record
+2. The change
+3. The rationale
+4. Open questions
+
+:::
+
+After each presentation, ask who should participate in the decision. How would the institution document the change?

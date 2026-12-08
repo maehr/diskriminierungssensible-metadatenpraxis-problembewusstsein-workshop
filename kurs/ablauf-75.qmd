@@ -1,4 +1,5 @@
 ---
+alternate-page: ../en/workshop/agenda-75.html
 title: Ablauf 75 Minuten
 description: Der Standardablauf des Workshops mit Zeitplan und Moderationshinweisen.
 ---

@@ -1,0 +1,81 @@
+---
+alternate-page: ../../hands-on/metadaten-audit.html
+title: 'Metadata audit'
+subtitle: 'Worksheet for group work'
+description: 'A five-step guide to analyzing a metadata record.'
+raster: true
+format:
+  html:
+    format-links:
+      - html
+      - text: Printable PDF
+        href: metadata-audit.pdf
+        icon: file-pdf
+      - text: Editable DOCX
+        href: metadata-audit.docx
+        icon: file-word
+  oer-typst:
+    margin:
+      x: 1.5cm
+      y: 1.2cm
+    fontsize: 9.5pt
+    include-in-header:
+      text: |
+        #set page(flipped: true)
+        // Writing space below the prompts of each step.
+        #set table(inset: (x, y) => if y > 0 { (x: 6pt, top: 6pt, bottom: 1.1cm) } else { 6pt })
+  oer-docx: default
+---
+
+**Our example:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+::: {.arbeitsblatt}
+
+| Step                | What to look for                                                                                                                                   | Finding | Possible action |
+| :------------------ | :------------------------------------------------------------------------------------------------------------------------------------------------- | :------ | :-------------- |
+| **A Observe**       | _Selection, language:_ What does it describe, what is missing? Which terms stand out? _Intersectional:_ What disappears between categories?        |         |                 |
+| **B Question**      | _Origin:_ Who created or adopted the metadata, when, and why? Which standards shaped it?                                                           |         |                 |
+| **C Contextualize** | _Context, perspectives:_ What context is missing? Who describes whom? _Intersectional:_ Whose experience falls between categories?                 |         |                 |
+| **D Decide**        | _Sensitivity, decision:_ What harm is possible? Change, add, keep, protect? _Intersectional:_ Does it affect multiply affected people differently? |         |                 |
+| **E Document**      | _Documentation, participation:_ What do we decide and why? Who takes part? How do others trace it?                                                 |         |                 |
+
+: {tbl-colwidths="[13,35,26,26]"}
+
+:::
+
+_Intersectional_ is not a separate row. Intersectionality is a perspective that runs through three steps.
+
+{{< pagebreak >}}
+
+## How to use the worksheet
+
+The metadata audit guides your group through the analysis of one example in five steps. Use your own example or a case card. The guiding questions below match the five rows of the worksheet. You do not have to answer every question. The audit is a short introduction. It does not replace the detailed [handbook checklists (in German)](https://maehr.github.io/diskriminierungsfreie-metadaten/#sec-checkliste).
+
+### A Observe
+
+- **Selection:** What does the record describe? What information does it include? What is missing? What took priority?
+- **Language:** Which categories and terms does it use? Which ones stand out? What seems self-evident or neutral?
+- **Intersectional:** Which intersections of categories become invisible?
+
+### B Question
+
+- **Origin:** Who created the metadata? When and for what purpose? Did the creators reuse data or descriptions? Which institutional decisions or standards shaped the record? Where are there uncertainties or gaps?
+
+### C Contextualize
+
+- **Context:** What historical, social, or institutional conditions shaped the object or source? What information do you need to interpret the data appropriately?
+- **Perspectives:** Who describes whom? What power relations matter here? Whose perspectives are missing?
+- **Intersectional:** Whose experience falls between the categories and therefore goes undescribed?
+
+### D Decide
+
+- **Sensitivity:** What harm could publication or reuse cause?
+- **Decision:** What should you keep, add, change, or protect? Which terms need context? Which historical terms do you need to preserve? Which names that people use for themselves or which alternative terms should you add? Where should the record make uncertainty visible? Does the material need a content note? Should access or presentation change?
+- **Intersectional:** Does the decision affect people who face multiple forms of discrimination differently?
+
+### E Document
+
+Record at least one decision. Answer each question:
+
+- **Documentation:** What would we change, add, keep, or protect? Why? How should we document the decision?
+- **Participation:** Who should help make this decision?

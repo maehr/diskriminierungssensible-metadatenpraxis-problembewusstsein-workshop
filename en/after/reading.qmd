@@ -1,0 +1,34 @@
+---
+alternate-page: ../../nach-dem-kurs/lektuere.html
+title: Further reading
+description: The handbook and selected readings for exploring workshop topics in more depth.
+nocite: '@*'
+bibliography: ../references.bib
+---
+
+Start with the handbook to explore the workshop topics in more depth. The selected readings below are sources for the slide deck.
+
+## Handbook
+
+[_Diskriminierungssensible Metadatenpraxis_ (in German)](https://maehr.github.io/diskriminierungsfreie-metadaten/) is the reference work for this educational resource. It uses decisions, checklists, and examples to guide readers through the research data lifecycle. The theory section explains the workshop concepts.
+
+The following handbook sections are in German:
+
+- [Theory: Key terms and concepts](https://maehr.github.io/diskriminierungsfreie-metadaten/#sec-theorie)
+- [Discrimination in and through data](https://maehr.github.io/diskriminierungsfreie-metadaten/#sec-diskriminierung-in-und-durch-daten)
+- [Bias and error](https://maehr.github.io/diskriminierungsfreie-metadaten/#sec-verzerrungen-und-fehler-bias)
+- [Checklists in the appendix](https://maehr.github.io/diskriminierungsfreie-metadaten/#sec-checkliste)
+
+The handbook’s bibliography includes additional readings.
+
+## Selected readings
+
+- **Classification and its consequences.** @bowker1999 show how classification systems organize reality and examine the consequences.
+- **Intersectionality.** @crenshaw1989 introduces the term through a study of US antidiscrimination law. @collins2000 develops the concept of interlocking systems of oppression.
+- **Bias in algorithms and search.** @buolamwini_gender_2018 measure differences in facial analysis performance at the intersection of gender and skin tone. @noble_algorithms_2018 examines how search engines reinforce racism.
+- **A taxonomy of bias.** @mehrabi2021 classify forms of bias by where they arise. The slide deck uses this classification.
+
+## References
+
+::: {#refs}
+:::

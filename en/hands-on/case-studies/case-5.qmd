@@ -1,0 +1,63 @@
+---
+alternate-page: ../../../hands-on/fallbeispiele/fall-5-sensible-inhalte.html
+title: 'Case 5. Sensitive content'
+subtitle: 'Photograph BSL 1001 G 1.1.13.2, State Archives of Basel-Stadt'
+description: 'A digitized photograph shows a person displayed in a human exhibition. Publication can harm individuals or communities.'
+format:
+  html:
+    format-links:
+      - html
+      - text: Printable PDF
+        href: case-5.pdf
+        icon: file-pdf
+      - text: Editable DOCX
+        href: case-5.docx
+        icon: file-word
+  oer-typst:
+    include-in-header:
+      text: |
+        #show table: set text(font: "Roboto Mono", size: 0.9em)
+  oer-docx: default
+---
+
+{{< include /_partials/content-note.qmd >}}
+
+**Issue:** Metadata or digitized material can contain information that may harm people or communities when others publish or reuse it.
+
+## Source material
+
+![Photograph BSL 1001 G 1.1.13.2 in the digital reading room of the State Archives of Basel-Stadt (screenshot, term partly masked).](../../assets/images/fallkarten/staatsarchiv-bs-439319-26232-maskiert.png){fig-alt="A photograph in the digital reading room shows a man climbing a pole. The reference code is BSL 1001 G 1.1.13.2. The title contains a colonial, racist term imposed on him. Part of the word is masked." width="100%"}
+
+The image viewer shows the following information. Five asterisks mask part of the term.
+
+::: {.datensatz}
+
+| Element          | Content                                                                                             |
+| :--------------- | :-------------------------------------------------------------------------------------------------- |
+| Title            | Kletternder Maori \"Bonny\" [Austral\*\*\*\*\* \"Bonny\"] (the opening words mean “climbing Maori”) |
+| Reference code   | BSL 1001 G 1.1.13.2                                                                                 |
+| Image            | Photograph of a man climbing a pole                                                                 |
+| Rights statement | StABS-gemeinfrei (public domain)                                                                    |
+| Functions        | Pages, Export                                                                                       |
+
+:::
+
+Original record: [State Archives of Basel-Stadt](https://dls.staatsarchiv.bs.ch/records/439319/26232/preview?context=%2Frecords%2F1007281).
+
+## Context
+
+The digital reading room of the State Archives of Basel-Stadt presents this photograph in the context of human exhibitions. The [historical terminology case card](case-2.qmd) shows a file that also includes the name “Bonny” in its title.
+
+{{< include /_partials/kontext-voelkerschauen.qmd >}}
+
+## Group task
+
+{{< include /_partials/arbeitsauftrag.qmd >}}
+
+**Questions for this case**
+
+- What does “gemeinfrei” (public domain) mean legally? What does it mean ethically?
+- Could the person in the photograph help decide whether it was taken and published?
+- What harm could publication, export, or reuse cause? Who could be affected?
+- What access options fall between unrestricted access and closure?
+- Who should take part in this decision?

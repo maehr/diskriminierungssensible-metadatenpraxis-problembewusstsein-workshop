@@ -1,0 +1,33 @@
+---
+alternate-page: ../../oer/materialien.html
+title: Download the materials
+description: Download the workshop materials in PDF, DOCX, and HTML formats.
+---
+
+Use the PDFs for printing. Use the DOCX files to adapt the materials in a word processor.
+
+## For participants
+
+| Material                                                                                  | PDF                                        | DOCX                                         |
+| ----------------------------------------------------------------------------------------- | ------------------------------------------ | -------------------------------------------- |
+| [Metadata audit](../hands-on/metadata-audit.qmd)                                          | [PDF](../hands-on/metadata-audit.pdf)      | [DOCX](../hands-on/metadata-audit.docx)      |
+| [Bring your own example](../hands-on/your-own-example.qmd)                                | [PDF](../hands-on/your-own-example.pdf)    | [DOCX](../hands-on/your-own-example.docx)    |
+| [Case 1. Missing context](../hands-on/case-studies/case-1.qmd)                            | [PDF](../hands-on/case-studies/case-1.pdf) | [DOCX](../hands-on/case-studies/case-1.docx) |
+| [Case 2. Historical terminology](../hands-on/case-studies/case-2.qmd)                     | [PDF](../hands-on/case-studies/case-2.pdf) | [DOCX](../hands-on/case-studies/case-2.docx) |
+| [Case 3. Controlled vocabularies and authority data](../hands-on/case-studies/case-3.qmd) | [PDF](../hands-on/case-studies/case-3.pdf) | [DOCX](../hands-on/case-studies/case-3.docx) |
+| [Case 4. Structural bias in a data model](../hands-on/case-studies/case-4.qmd)            | [PDF](../hands-on/case-studies/case-4.pdf) | [DOCX](../hands-on/case-studies/case-4.docx) |
+| [Case 5. Sensitive content](../hands-on/case-studies/case-5.qmd)                          | [PDF](../hands-on/case-studies/case-5.pdf) | [DOCX](../hands-on/case-studies/case-5.docx) |
+| [Transfer card](../after/transfer.qmd)                                                    | [PDF](../after/transfer.pdf)               | [DOCX](../after/transfer.docx)               |
+
+## For facilitators
+
+| Material                                                                       | Format                                           |
+| ------------------------------------------------------------------------------ | ------------------------------------------------ |
+| Standalone slide deck for offline use                                          | [HTML](../slides/slides.html)                    |
+| Printable slide deck                                                           | [PDF](../slides/slides.pdf)                      |
+| [Presentation video](../input/video.qmd), 14 minutes and 40 seconds, in German | [MP4](../assets/video/input.mp4)                 |
+| [Facilitator notes on the case cards](../workshop/case-notes.qmd)              | Web page. Use your browser to print it as a PDF. |
+
+## Download the entire site
+
+Each [GitHub release](https://github.com/maehr/diskriminierungssensible-metadatenpraxis-problembewusstsein-workshop/releases) includes a ZIP archive of the website for that version. Extract the archive and open it in your browser for offline use.

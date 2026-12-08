@@ -1,8 +1,11 @@
 <header id="title-block-header" class="quarto-title-block default">
+$if(alternate-page)$
+<a href="$alternate-page$" hreflang="$alternate-lang$" lang="$alternate-lang$">$alternate-label$</a>
+$endif$
 $if(kicker)$
 <div class="kicker">
 <span class="kicker-bereich">$kicker$</span>
-<span class="kicker-tags">$if(entwurf)$<span class="kicker-tag kicker-entwurf">Entwurf</span>$endif$$if(zielgruppe)$<span class="kicker-tag">$zielgruppe$</span>$endif$</span>
+<span class="kicker-tags">$if(entwurf)$<span class="kicker-tag kicker-entwurf">$draft-label$</span>$endif$$if(zielgruppe)$<span class="kicker-tag">$zielgruppe$</span>$endif$</span>
 </div>
 $endif$
 <div class="quarto-title">

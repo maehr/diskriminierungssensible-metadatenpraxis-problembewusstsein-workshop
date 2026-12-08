@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="dg" viewBox="0 0 1480 510" role="img" aria-labelledby="dg00-t dg00-d" font-family="Inter, Helvetica Neue, Arial, sans-serif">
+<title id="dg00-t">Three families of bias</title>
+<desc id="dg00-d">Three separate boxes show eight forms of data bias, two forms of bias in algorithms, and nine forms of user interaction bias. Each form can arise independently.</desc>
+<rect x="20" y="20" width="400" height="470" rx="18" fill="#EEF1F4"/>
+<text x="48" y="72" font-size="30" font-weight="700" fill="#000000" text-anchor="start">Data</text>
+<text x="48" y="104" font-size="20" font-weight="700" fill="#8A6422" text-anchor="start" font-family="Play, Inter, sans-serif">Data bias</text>
+<text x="74" y="152" font-size="21" font-weight="500" fill="#5F6B76" text-anchor="end">1</text>
+<text x="88" y="152" font-size="21" font-weight="400" fill="#24303A" text-anchor="start">Measurement bias</text>
+<text x="74" y="188" font-size="21" font-weight="500" fill="#5F6B76" text-anchor="end">2</text>
+<text x="88" y="188" font-size="21" font-weight="400" fill="#24303A" text-anchor="start">Omitted variable bias</text>
+<text x="74" y="224" font-size="21" font-weight="500" fill="#5F6B76" text-anchor="end">3</text>
+<text x="88" y="224" font-size="21" font-weight="400" fill="#24303A" text-anchor="start">Representation bias</text>
+<text x="74" y="260" font-size="21" font-weight="500" fill="#5F6B76" text-anchor="end">4</text>
+<text x="88" y="260" font-size="21" font-weight="400" fill="#24303A" text-anchor="start">Aggregation bias</text>
+<text x="74" y="296" font-size="21" font-weight="500" fill="#5F6B76" text-anchor="end">5</text>
+<text x="88" y="296" font-size="21" font-weight="400" fill="#24303A" text-anchor="start">Sampling bias</text>
+<text x="74" y="332" font-size="21" font-weight="500" fill="#5F6B76" text-anchor="end">6</text>
+<text x="88" y="332" font-size="21" font-weight="400" fill="#24303A" text-anchor="start">Longitudinal data fallacy</text>
+<text x="74" y="368" font-size="21" font-weight="500" fill="#5F6B76" text-anchor="end">7</text>
+<text x="88" y="368" font-size="21" font-weight="400" fill="#24303A" text-anchor="start">Historical bias</text>
+<text x="74" y="404" font-size="21" font-weight="500" fill="#5F6B76" text-anchor="end">8</text>
+<text x="88" y="404" font-size="21" font-weight="400" fill="#24303A" text-anchor="start">Population bias</text>
+<rect x="540" y="20" width="400" height="470" rx="18" fill="#EEF1F4"/>
+<text x="568" y="72" font-size="30" font-weight="700" fill="#000000" text-anchor="start">Algorithms</text>
+<text x="568" y="104" font-size="20" font-weight="700" fill="#8A6422" text-anchor="start" font-family="Play, Inter, sans-serif">Bias in algorithms</text>
+<text x="594" y="152" font-size="21" font-weight="500" fill="#5F6B76" text-anchor="end">9</text>
+<text x="608" y="152" font-size="21" font-weight="400" fill="#24303A" text-anchor="start">Algorithmic bias</text>
+<text x="594" y="188" font-size="21" font-weight="500" fill="#5F6B76" text-anchor="end">10</text>
+<text x="608" y="188" font-size="21" font-weight="400" fill="#24303A" text-anchor="start">Evaluation bias</text>
+<rect x="1060" y="20" width="400" height="470" rx="18" fill="#EEF1F4"/>
+<text x="1088" y="72" font-size="30" font-weight="700" fill="#000000" text-anchor="start">User interaction</text>
+<text x="1088" y="104" font-size="20" font-weight="700" fill="#8A6422" text-anchor="start" font-family="Play, Inter, sans-serif">User interaction bias</text>
+<text x="1114" y="152" font-size="21" font-weight="500" fill="#5F6B76" text-anchor="end">11</text>
+<text x="1128" y="152" font-size="21" font-weight="400" fill="#24303A" text-anchor="start">Presentation bias</text>
+<text x="1114" y="188" font-size="21" font-weight="500" fill="#5F6B76" text-anchor="end">12</text>
+<text x="1128" y="188" font-size="21" font-weight="400" fill="#24303A" text-anchor="start">Ranking bias</text>
+<text x="1114" y="224" font-size="21" font-weight="500" fill="#5F6B76" text-anchor="end">13</text>
+<text x="1128" y="224" font-size="21" font-weight="400" fill="#24303A" text-anchor="start">Popularity bias</text>
+<text x="1114" y="260" font-size="21" font-weight="500" fill="#5F6B76" text-anchor="end">14</text>
+<text x="1128" y="260" font-size="21" font-weight="400" fill="#24303A" text-anchor="start">Emergent bias</text>
+<text x="1114" y="296" font-size="21" font-weight="500" fill="#5F6B76" text-anchor="end">15</text>
+<text x="1128" y="296" font-size="21" font-weight="400" fill="#24303A" text-anchor="start">Self-selection bias</text>
+<text x="1114" y="332" font-size="21" font-weight="500" fill="#5F6B76" text-anchor="end">16</text>
+<text x="1128" y="332" font-size="21" font-weight="400" fill="#24303A" text-anchor="start">Social bias</text>
+<text x="1114" y="368" font-size="21" font-weight="500" fill="#5F6B76" text-anchor="end">17</text>
+<text x="1128" y="368" font-size="21" font-weight="400" fill="#24303A" text-anchor="start">Behavioral bias</text>
+<text x="1114" y="404" font-size="21" font-weight="500" fill="#5F6B76" text-anchor="end">18</text>
+<text x="1128" y="404" font-size="21" font-weight="400" fill="#24303A" text-anchor="start">Temporal bias</text>
+<text x="1114" y="440" font-size="21" font-weight="500" fill="#5F6B76" text-anchor="end">19</text>
+<text x="1128" y="440" font-size="21" font-weight="400" fill="#24303A" text-anchor="start">Content production bias</text>
+</svg>

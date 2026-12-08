@@ -1,4 +1,5 @@
 ---
+alternate-page: ../../en/hands-on/case-studies/case-2.html
 title: 'Fall 2: Historische Bezeichnung'
 subtitle: Dossier BSL 1001 N 2.13, Staatsarchiv Basel-Stadt
 description: Ein historisch überlieferter Begriff ist heute diskriminierend. Quellentreue steht gegen heutige Beschreibungspraxis.

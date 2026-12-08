@@ -1,0 +1,43 @@
+---
+alternate-page: ../../oer/quelldateien.html
+title: Editable source files
+description: Adapt the materials to your setting, with or without Quarto.
+---
+
+You can adapt individual materials or rebuild the entire website. Distribute adaptations under the [CC BY-SA 4.0 license](license.qmd).
+
+## With a word processor
+
+Download the DOCX files from the [materials page](materials.qmd). Open them in a word processor to change the examples or timing.
+
+## With Quarto
+
+The [repository](https://github.com/maehr/diskriminierungssensible-metadatenpraxis-problembewusstsein-workshop/tree/main/en) contains the English Quarto source files. Quarto uses them to generate the website, PDFs, and editable Word documents.
+
+| Path in the English project | Contents                                                          |
+| --------------------------- | ----------------------------------------------------------------- |
+| `index.qmd`                 | Home page                                                         |
+| `workshop/`                 | Learning objectives, preparation, agendas, and facilitation notes |
+| `input/`                    | Slides, video, transcript, and key concepts                       |
+| `slides/slides.qmd`         | Slide deck source                                                 |
+| `hands-on/`                 | Metadata audit, guide to using your own examples, and case cards  |
+| `tools/`                    | Links to handbook checklists                                      |
+| `after/`                    | Transfer card and further reading                                 |
+| `_partials/`                | Shared text, including the content note                           |
+| `site.scss`                 | Website typography and colors, based on the slide deck            |
+| `_extensions/oer/`          | Typst print template for the PDFs                                 |
+| `_quarto.yml`               | Website navigation and settings                                   |
+
+To preview the site locally, follow these steps.
+
+::: {.schritte}
+
+1. Install [Quarto](https://quarto.org/docs/get-started/), [Node.js](https://nodejs.org/), and [uv](https://docs.astral.sh/uv/).
+2. Clone the repository or create a fork and clone it.
+3. From the repository root, run `npm ci` and `uv sync`.
+4. Run `npm run preview:en` to start the English preview.
+5. Edit the English `.qmd` files. The preview updates automatically.
+
+:::
+
+After rendering the English deck, run `npm run slides:pdf:en` from the repository root to create its PDF.

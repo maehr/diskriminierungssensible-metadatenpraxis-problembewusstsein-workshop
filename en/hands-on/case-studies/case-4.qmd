@@ -1,0 +1,84 @@
+---
+alternate-page: ../../../hands-on/fallbeispiele/fall-4-datenmodell.html
+title: 'Case 4. Structural bias in a data model'
+subtitle: 'The “Geschlecht” field in the Integrated Authority File (GND)'
+description: 'A data model has limited or no means to represent certain identities.'
+format:
+  html:
+    format-links:
+      - html
+      - text: Printable PDF
+        href: case-4.pdf
+        icon: file-pdf
+      - text: Editable DOCX
+        href: case-4.docx
+        icon: file-word
+  oer-typst:
+    include-in-header:
+      text: |
+        #show table: set text(font: "Roboto Mono", size: 0.9em)
+  oer-docx: default
+---
+
+**Issue:** A data model can restrict or prevent the representation of particular identities, relationships, or perspectives.
+
+## Source material
+
+![Documentation of the GND “Geschlecht” field (screenshot).](../../slides/images/dnb-gnd-geschlecht-1.png){fig-alt="The German National Library’s standards documentation describes the GND field “Geschlecht,” which records a person’s sex or gender in standardized form." width="100%"}
+
+![Codes in the GND “Geschlecht” field (screenshot).](../../slides/images/dnb-gnd-geschlecht-2.png){fig-alt="The GND documentation lists codes only for male and female. A different value, such as intersex, can be recorded only as free text in another field." width="100%"}
+
+The “Code” subfield allows two values. English translations appear in parentheses.
+
+::: {.datensatz}
+
+| Value             | PICA | Alma, Aleph (ISO 5218) |
+| :---------------- | :--- | :--------------------- |
+| männlich (male)   | m    | 1                      |
+| weiblich (female) | f    | 2                      |
+
+:::
+
+The documentation states (June 2026):
+
+> In der Regel wird nur eine Geschlechtsangabe erfasst. Eine von der codierten Form abweichende Geschlechtsangabe wie beispielsweise intersexuell darf im Datenfeld Historische oder biographische Angaben als Freitext erfasst werden, wenn diese Angabe sich im Werk der Person widerspiegelt bzw. Teil der öffentlichen Darstellung ist.
+
+English translation: As a rule, only one designation of sex or gender is recorded. A designation that differs from the coded form, such as intersex, may be entered as free text in the “Historical or biographical information” field if the person’s work reflects that information or it is part of the public presentation.
+
+The documentation adds:
+
+> Sollte es in einem solchen Fall passend und von der Person erwünscht sein, darf sowohl der Code für weiblich als auch für männlich erfasst werden.
+
+English translation: If this is appropriate in such a case and the person wishes it, both the code for female and the code for male may be recorded.
+
+The field is optional and repeatable in person records.
+
+Original documentation: [German National Library (in German)](https://sta.dnb.de/doc/GND-DF-PERSON-GESCHLECHT).
+
+## Context
+
+The _Gemeinsame Normdatei_ (Integrated Authority File, GND) is the main authority file for people, corporate bodies, places, and subject terms in German-speaking countries. The German National Library maintains it with library networks and other institutions. Many catalogs, archives, and research projects reuse its data about people.
+
+## Group task
+
+{{< include /_partials/arbeitsauftrag.qmd >}}
+
+**Questions for this case**
+
+- Whom does this field fail to represent? What happens to their records?
+- What does the condition “Teil der öffentlichen Darstellung” (part of the public presentation) mean for historical figures?
+- Where does a free-text value appear? Where does a code appear? How does that affect search and analysis?
+- Who should decide which values a field like this accepts?
+
+## Optional example: The name index in Élites suisses
+
+Groups with more time or an interest in research databases can also examine this example.
+
+![The index of people in the Élites suisses database (screenshot).](../../slides/images/elitessuisses-index-personnes.png){fig-alt="The Élites suisses index lists people alphabetically by surname. Its columns are Nom, Prénom, Dates, Mandats, and Projet." width="100%"}
+
+The index sorts people alphabetically using the “Nom” (surname) field. It displays Nom (surname), Prénom (given name), Dates (dates), Mandats (offices held), and Projet (project).
+
+Original data: [Élites suisses index of people](https://elitessuisses.unil.ch/indexPersonnes.php).
+
+- How would you find a woman known by her surname before marriage?
+- Whom does a name change affect? Whom does it leave unaffected?

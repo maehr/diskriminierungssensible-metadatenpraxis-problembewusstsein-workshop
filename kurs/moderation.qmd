@@ -1,4 +1,5 @@
 ---
+alternate-page: ../en/workshop/facilitation.html
 title: Hinweise für Kursleitende
 description: Moderationsprinzipien, Fragen für die Gruppenarbeit und der Umgang mit schwierigen Diskussionen.
 ---

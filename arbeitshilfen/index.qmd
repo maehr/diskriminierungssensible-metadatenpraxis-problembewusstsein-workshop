@@ -1,4 +1,5 @@
 ---
+alternate-page: ../en/tools/index.html
 title: Arbeitshilfen
 description: Die Checklisten des Handbuchs, zugeordnet zu den Themen und Schritten des Workshops.
 ---

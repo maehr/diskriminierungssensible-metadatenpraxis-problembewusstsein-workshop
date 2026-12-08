@@ -1,4 +1,5 @@
 ---
+alternate-page: ../en/oer/materials.html
 title: Materialien herunterladen
 description: Alle Materialien der OER als PDF, DOCX und HTML.
 ---

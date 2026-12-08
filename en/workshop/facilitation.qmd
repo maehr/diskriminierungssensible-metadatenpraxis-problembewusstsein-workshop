@@ -1,0 +1,94 @@
+---
+alternate-page: ../../kurs/moderation.html
+title: Facilitation guide
+description: Facilitation principles, prompts for group work, and ways to handle difficult discussions.
+---
+
+Use these prompts in small groups or during whole-group discussion, especially when a conversation about terminology reaches an impasse.
+
+## Facilitation principles
+
+- Distinguish observation from evaluation.
+- Identify several possible courses of action.
+- Avoid suggesting a single universally correct solution.
+- Ask about consequences.
+- Allow participants to express uncertainty.
+- Consider institutional conditions.
+- Take affected groups’ perspectives and the names they use for themselves seriously.
+- Help groups record their decisions.
+
+## Questions to move beyond “Which term is correct?”
+
+When a discussion keeps returning to the correct term, ask:
+
+- Where does the term appear: in the source, transcription, description, or index?
+- Who uses it?
+- For what purpose?
+- What alternatives exist?
+- What consequences would each option have?
+- What needs to be preserved?
+- What requires explanation?
+- Who should participate in the decision?
+
+## Should we retain or correct historical terms? {#historical-terms}
+
+Almost every group encounters this question. Treat it as a dilemma that calls for a decision, not as a question of knowledge. Invite participants to weigh the following considerations:
+
+- Fidelity to the source
+- The ability to trace historical usage
+- Discoverability
+- Respectful present-day language
+- The terms people use for themselves
+- Potential harm
+- Documentation of changes
+- Differences between the source, transcription, description, and index
+
+For a fuller discussion, see [Historical terms (in German)](https://maehr.github.io/diskriminierungsfreie-metadaten/#sec-historische-begriffe).
+
+## Handling difficult discussions
+
+Discussions about discrimination can become personal. The [content note](content-note.qmd) sets expectations. Here are some common situations.
+
+**Someone repeats a discriminatory term without an analytical reason.**
+: Give a friendly reminder about the content note. Suggest a phrase such as “the term in the title.”
+
+**Someone shares a personal experience of discrimination.**
+: Acknowledge the contribution and thank the person. Refrain from asking for details. Sharing personal experiences is voluntary.
+
+**The discussion turns into moral judgments about individuals.**
+: Return to practices and structures. Which standards, routines, or institutional conditions led to this description?
+
+**The group asks for the correct solution.**
+: Describe at least two options and their consequences. Under which conditions would each option work best?
+
+**The group sees no problem with the example.**
+: Ask about omissions, categories, and reuse. Who might struggle to find the record? What happens when another system imports it?
+
+**A participant steps back.**
+: Respect the decision. Offer a different case card or group role, such as note-taker, if helpful.
+
+**Time runs short.**
+: List open questions where everyone can see them. Refer participants to the handbook and the transfer activity.
+
+## Discussion with many groups {#many-groups}
+
+The agendas assume up to four groups. With more groups, the whole-group discussion is too short for every group to present. Choose a format based on the number of groups:
+
+| Groups    | Whole-group discussion                                                                                                                                                    |
+| :-------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Up to 4   | Each group presents one finding and one decision (60 minutes: about 2 minutes each; 75 minutes: 2 to 3 minutes each; 90 minutes: at most 3 minutes each, with questions). |
+| 5 to 6    | Each group names one decision in one minute. Record the decisions in the four columns of the flip chart. Discuss one or two contrasts in more depth.                      |
+| 7 or more | Gallery walk: groups post their worksheets and spend five minutes reading the other results. Then discuss two or three contrasting cases.                                 |
+
+As an alternative to a gallery walk, groups can write their decision on a card. Choose two or three cases from the cards for the whole-group discussion. With about 30 or more participants, a second facilitator is helpful.
+
+## Transfer and closing prompts
+
+- What problematic or potentially problematic aspect did you identify?
+- Why does it matter?
+- What alternative did you propose? What is your rationale?
+- Who should participate in the decision?
+- Name one thing you will check in data or metadata in the future.
+- Name one thing your project or institution should discuss.
+
+At the end, ask for feedback on this resource by email to <moritz.maehr@gmail.com> or through the [feedback and contributions](../oer/feedback.qmd) page. Your own feedback as a facilitator is welcome too.

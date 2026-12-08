@@ -1,4 +1,5 @@
 ---
+alternate-page: ../en/oer/sources.html
 title: Bearbeitbare Quelldateien
 description: Wie Sie die OER an Ihren Kontext anpassen, mit oder ohne Quarto.
 ---

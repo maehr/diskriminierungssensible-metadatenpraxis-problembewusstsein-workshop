@@ -1,0 +1,60 @@
+---
+alternate-page: ../../kurs/vorbereitung.html
+title: Preparation
+description: What to prepare, print, and send before the workshop.
+---
+
+Send the invitation early and read the case cards in advance to keep preparation time short.
+
+## Before the workshop
+
+::: {.schritte}
+
+1. Choose a workshop length of [60](agenda-60.qmd), [75](agenda-75.qmd), or [90 minutes](agenda-90.qmd).
+2. Invite participants to bring an example using the invitation below. Include the [content note](content-note.qmd).
+3. Read the [case cards](../hands-on/case-studies/index.qmd) and [case notes](case-notes.qmd). Select cards that suit your audience.
+4. Review the [slides](../input/slides.qmd). The slide guide identifies the slides for each workshop length.
+5. Read the [facilitation guide](facilitation.qmd), especially the section on difficult discussions.
+
+:::
+
+## Materials list
+
+| Material                                         | Quantity                                  | Notes                          |
+| ------------------------------------------------ | ----------------------------------------- | ------------------------------ |
+| Slides (HTML or PDF)                             | One set                                   | Projector or screen            |
+| [Metadata audit](../hands-on/metadata-audit.qmd) | One per group, A4 landscape               | PDF or DOCX                    |
+| [Case cards](../hands-on/case-studies/index.qmd) | One set per group without its own example | Print participant cards only   |
+| [Transfer card](../after/transfer.qmd)           | One per person                            |                                |
+| [Case notes](case-notes.qmd)                     | One set for the facilitator               | Keep for facilitator use       |
+| Flip chart or digital whiteboard                 | One                                       | For the whole-group discussion |
+
+## Invitation
+
+Suggested text:
+
+> If possible, bring a metadata record, catalog entry, or description from your research or institution. Choose an example that raises questions for you about names, categories, historical context, or sensitive content.
+
+Include a link to [Bring your own example](../hands-on/your-own-example.qmd). It explains how to choose an example and protect confidential information.
+
+## Working with participants’ examples
+
+Personal examples help participants apply what they learn, but can also raise uncertainty.
+
+- An example can look ordinary. An unremarkable record often reveals how easily decisions become taken for granted.
+- Ask the person who brought the example to introduce its context. Then analyze it as a group.
+- Focus on the record. Avoid judging the person who created it.
+- Keep confidential information outside the workshop. A screenshot or printout is sufficient. Anonymize it as needed.
+- If a group has several examples, ask them to choose one. They can revisit the others during the transfer activity.
+
+## Forming groups
+
+- Form groups of three to five.
+- As a guideline, up to about 20 participants make up to four groups. Then every group can present in the whole-group discussion. With more groups, choose a shorter discussion format (see [Discussion with many groups](facilitation.qmd#many-groups)).
+- Distribute participants who brought examples across the groups. Give a case card to each group without an example.
+- Consider your purpose when forming groups. Mixing researchers and GLAM practitioners brings different perspectives together. Grouping colleagues allows a closer discussion of institutional conditions.
+- Ask each group to choose a timekeeper and a note-taker.
+
+## Running the workshop online
+
+Share the slides on screen. Use breakout rooms for group work. Give each group the metadata audit as a DOCX file or shared document.

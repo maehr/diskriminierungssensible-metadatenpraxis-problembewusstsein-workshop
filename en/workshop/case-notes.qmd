@@ -1,0 +1,106 @@
+---
+alternate-page: ../../kurs/hinweise-fallkarten.html
+title: Case notes for facilitators
+description: Possible findings, options for action, and facilitation prompts for all five case cards.
+---
+
+These notes accompany the [case cards](../hands-on/case-studies/index.qmd). They suggest possible findings and actions. The lists are not model answers. Groups often reach different conclusions that they can justify equally well. Reserve these notes for facilitators.
+
+The observations refer to the screenshots on the cards. Check the linked records before the workshop because the originals may have changed.
+
+## Case 1. The “Knie Völkerschau” poster {#case-1}
+
+**Possible findings**
+
+- The title repeats the poster text, “Knie Völkerschau.” The metadata does not explain what a _Völkerschau_ (human exhibition) was.
+- The description “tre håndværkere ved arbejdet” (three craftspeople at work) identifies the subject. It omits the poster’s purpose of advertising a display of people.
+- The record classifies the item only as a circus poster. The “Topic” field is empty, so the record has no subject headings. People who search for human exhibitions or colonialism find the poster only through the word “Völkerschau” in the title.
+- The date “1969?” communicates uncertainty. This is a useful practice.
+- The “Id” field contains a file name (`PL000012.tif`). This identifier means nothing to users.
+
+**Possible actions**
+
+- Add context about human exhibitions and cite relevant scholarship.
+- Add subject headings that help researchers studying these shows find the poster.
+- Expand the image description. How does the poster portray the people it depicts?
+
+**Facilitation prompt.** Groups often see no problem at first. Who can find the poster? Who might miss it? What would someone learn from the metadata alone?
+
+## Case 2. File BSL 1001 N 2.13 {#case-2}
+
+**Possible findings**
+
+- The file title contains a racist colonial name imposed on people by others. Quotation marks probably indicate a source term. The interface offers no explanation.
+- The image record BSL 1001 G 1.1.13.2 uses a new description and gives the historical title in brackets. This preserves the original wording while giving the new description priority.
+- The file and the individual image handle the term differently. The approach is inconsistent across levels.
+- The new label “Maori” raises another question. What source supports it? The usual spelling of the name the people use for themselves is “Māori.”
+- The historical term remains searchable. This can support research and also cause harm.
+
+**Possible actions**
+
+- Keep the historical title and the current description in separate fields with clear labels.
+- Add a content note and a short contextual explanation.
+- Record the date, reason, and source for the change.
+- Involve communities and specialists in naming decisions.
+
+**Facilitation prompt.** Help the group avoid saying the term unnecessarily. Ask how it appears in the source, catalog title, and search index. See [Historical terms (in German)](https://maehr.github.io/diskriminierungsfreie-metadaten/#sec-historische-begriffe).
+
+## Case 3. Crimea in Wikidata {#case-3}
+
+**Possible findings**
+
+- Wikidata represents Crimea’s disputed status with the qualifiers “de jure” and “de facto.” This accommodates multiple perspectives.
+- Linked items such as cities and administrative units do not consistently carry this ambiguity through.
+- The map on Wikimedia Commons shows only one perspective.
+- The English description mentions the conflict. The German description does not. Descriptions in authority data can differ by language.
+- People using Wikidata as an authority file adopt decisions made by another community, often without realizing it.
+
+**Possible actions** (from the slide on Crimea)
+
+- Document the schema, version, and scope of modeling decisions.
+- Provide parallel fields for different perspectives, including de jure and de facto status or self-designations and names assigned by others.
+- Provide verifiable sources and provenance.
+- Mark conflicts and uncertainties in machine-readable form. Specify status, period, and geographic scope.
+
+**Facilitation prompt.** The case involves an ongoing political conflict. Focus on modeling. How does a data model represent a dispute? The workshop does not aim to evaluate the conflict itself.
+
+## Case 4. The GND “Geschlecht” field {#case-4}
+
+**Possible findings**
+
+- The codes cover only “männlich” (male) and “weiblich” (female). Other information appears as free text in a different field. Where appropriate and if the person wishes, catalogers can record both codes. The categories themselves remain binary.
+- Free text is harder to search and analyze than a code. People outside the binary codes disappear from analyses that rely on them.
+- For historical figures, it is difficult to establish whether information meets the condition “Teil der öffentlichen Darstellung” (part of the public presentation).
+- The table refers to ISO 5218, which also includes 0 (not known) and 9 (not applicable). The visible GND documentation does not provide for these codes.
+- Many systems reuse GND data, so the decision has effects well beyond the authority file.
+- In the Élites suisses variant, a surname index makes it harder to find people whose names have changed. This affects married and divorced women more than other groups.
+
+**Possible actions**
+
+- Allow open-ended or additional values in the local system. Record self-designations separately from information found in sources.
+- Leave the field empty if reliable information is unavailable. The GND allows this because the field is optional for persons.
+- Propose changes to the authority file editors.
+- Index name variants, including surnames used before marriage, as equally valid search terms.
+
+**Facilitation prompt.** The case illustrates structural discrimination without discriminatory language. Who designed the field? Whose consent would a change require?
+
+## Case 5. Photograph BSL 1001 G 1.1.13.2 {#case-5}
+
+**Possible findings**
+
+- The photograph shows a person exhibited in a human exhibition. The record does not establish whether they could consent to being photographed or to publication.
+- The rights statement “StABS-gemeinfrei” (“StABS public domain”) addresses copyright. Questions about dignity, personality rights, and the interests of descendants and communities remain open.
+- The viewer offers an export function. People can circulate the image without its context.
+- The excerpt shows neither a content note nor a contextual explanation.
+- The individual image has no date (“keine Angabe,” not specified). The file BSL 1001 N 2.13 is dated 1883. The parent unit has the title “Strassenwärter; Kletternder Maori [Völkerschau]” (road worker; climbing Maori [human exhibition]).
+
+**Possible actions**
+
+- Add context.
+- Add a content note.
+- Change how the image appears. For example, show a preview with a note before displaying the full image.
+- Provide different levels of access, such as full access for research and contextualized public access.
+- Reduce the amount of sensitive information displayed.
+- Document the decision.
+
+**Facilitation prompt.** This workshop also shows the image. Is viewing it necessary for the analysis? Offer groups the option of working from the text description alone. See [Handling sensitive and discriminatory content (in German)](https://maehr.github.io/diskriminierungsfreie-metadaten/#sec-52-umgang-mit-sensiblen-und-diskriminierenden-inhalten).

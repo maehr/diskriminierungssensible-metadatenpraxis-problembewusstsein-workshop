@@ -1,0 +1,53 @@
+---
+alternate-page: ../../oer/lizenz.html
+title: License
+description: Licenses, terms of reuse, and how to cite this resource.
+---
+
+You may use, adapt, and share this resource under the terms below.
+
+## Content under CC BY-SA 4.0
+
+The text, worksheets, case cards, and slide deck use the [Creative Commons Attribution-ShareAlike 4.0 International license](https://creativecommons.org/licenses/by-sa/4.0/). The repository includes the [full license text](https://github.com/maehr/diskriminierungssensible-metadatenpraxis-problembewusstsein-workshop/blob/main/LICENSE-CCBYSA.md).
+
+You may copy and redistribute the material in any medium or format. You may also remix, transform, and build on it, including for commercial purposes. These conditions apply:
+
+- **Attribution.** Credit the authors, identify the license and source, and indicate any changes you made.
+- **ShareAlike.** Distribute your adaptations under the same license.
+
+The [handbook (in German)](https://maehr.github.io/diskriminierungsfreie-metadaten/) uses the same license, so you can combine content from both works.
+
+## Code under AGPL-3.0
+
+The configuration, workflows, and scripts use the [GNU Affero General Public License v3.0](https://www.gnu.org/licenses/agpl-3.0.html) (SPDX identifier `AGPL-3.0-only`). The repository includes the [full code license](https://github.com/maehr/diskriminierungssensible-metadatenpraxis-problembewusstsein-workshop/blob/main/LICENSE-AGPL.md).
+
+## Screenshots of records
+
+The case cards and slides include screenshots of catalog, archive, and authority records. The OER license excludes those screenshots and the objects they depict. The respective institutions and rights holders retain their rights. Check the rights before reusing screenshots outside this resource.
+
+## Screenshot credits
+
+| Screenshot                       | Source                                                                                                                        | Rights statement of the source                                  | Used in                     |
+| :------------------------------- | :---------------------------------------------------------------------------------------------------------------------------- | :-------------------------------------------------------------- | :-------------------------- |
+| “Knie Völkerschau” poster        | [Royal Danish Library (Det Kgl. Bibliotek)](https://digitalesamlinger.kb.dk/images/billed/2010/okt/billeder/object488811/en/) | Protected by copyright                                          | Slide 2, case 1, video      |
+| Crimea (Q7835)                   | [Wikidata](https://www.wikidata.org/wiki/Q7835)                                                                               | Data CC0                                                        | Slides 5–6, case 3, video   |
+| “Map of the Crimea.png”          | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Map_of_the_Crimea.png), Maximilian Dörrbecker (Chumwa)            | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) | Slide 7, case 3, video      |
+| BSL 1001 G 1.1.13.2              | [Basel-Stadt State Archives](https://dls.staatsarchiv.bs.ch/records/439319)                                                   | “StABS-gemeinfrei” (StABS public domain)                        | Slide 11, case 5, video     |
+| BSL 1001 N 2.13                  | [Basel-Stadt State Archives](https://dls.staatsarchiv.bs.ch/records/1007281)                                                  | Catalog entry without an image                                  | Slide 12, case 2, video     |
+| Index des personnes              | [Élites suisses](https://elitessuisses.unil.ch/indexPersonnes.php), University of Lausanne                                    | Not stated                                                      | Slide 15, case 4, video     |
+| “Geschlecht” (gender) data field | [German National Library](https://sta.dnb.de/doc/GND-DF-PERSON-GESCHLECHT)                                                    | Not stated                                                      | Slides 18–19, case 4, video |
+| Genocide memorial, Ejmiacin      | [Bildindex](https://www.bildindex.de/document/obj20544407), Bildarchiv Foto Marburg                                           | Not checked                                                     | Slide 22, video             |
+
+Rights last checked: October 7, 2026.
+
+## Attribution
+
+You can credit the English edition as follows:
+
+> Moritz Mähr and Noëlle Schnegg, _Discrimination-Sensitive Metadata Practices. An Open Educational Resource for a Hands-on Workshop._ English translation of _Diskriminierungssensible Metadatenpraxis_. <https://maehr.github.io/diskriminierungssensible-metadatenpraxis-problembewusstsein-workshop/en/>. Licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+If you adapt the material, add “Adapted by [name], [year].”
+
+## Citation
+
+The [citation file](https://github.com/maehr/diskriminierungssensible-metadatenpraxis-problembewusstsein-workshop/blob/main/CITATION.cff) contains the bibliographic metadata. The resource will receive a DOI with its first Zenodo release. This section will then list it.

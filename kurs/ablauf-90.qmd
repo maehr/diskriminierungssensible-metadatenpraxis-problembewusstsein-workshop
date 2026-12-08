@@ -1,4 +1,5 @@
 ---
+alternate-page: ../en/workshop/agenda-90.html
 title: Ablauf 90 Minuten
 description: Das Langformat des Workshops mit einer Umsetzungsphase.
 ---

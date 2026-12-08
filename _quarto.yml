@@ -18,6 +18,9 @@ project:
 lang: de
 # Every page is a draft until the author review. Set entwurf: false per page after the review.
 entwurf: true
+draft-label: Entwurf
+alternate-label: English
+alternate-lang: en-US
 
 website:
   title: Diskriminierungssensible Metadatenpraxis

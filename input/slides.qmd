@@ -1,4 +1,5 @@
 ---
+alternate-page: ../en/input/slides.html
 title: Slides
 description: Das Foliendeck für den Input, mit einer Übersicht, welche Folien zu welchem Zeitformat gehören.
 zielgruppe: Für Kursleitende

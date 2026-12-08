@@ -1,0 +1,30 @@
+---
+alternate-page: ../../../hands-on/fallbeispiele/index.html
+title: Case studies
+description: Five case cards for groups without their own example. Each card addresses a different issue.
+---
+
+Choose a case card if your group did not bring an example. Each card includes the source material, context, and a group task. Some issues are easy to recognize in the wording of a record. Others emerge only when you examine a category, a data model, or an access decision.
+
+Each case card is available as a web page, a printable PDF, and an editable Word document. Look under “Other formats” on the case page for downloads.
+
+| Case card                                            | Issue                           | What to examine                                                                       |
+| :--------------------------------------------------- | :------------------------------ | :------------------------------------------------------------------------------------ |
+| [Case 1. The “Knie Völkerschau” poster](case-1.qmd)  | Missing context                 | Formally accurate metadata can leave out essential historical or social context.      |
+| [Case 2. File BSL 1001 N 2.13](case-2.qmd)           | Historical terminology          | A term carried over from the historical record is discriminatory today.               |
+| [Case 3. Crimea in Wikidata](case-3.qmd)             | Controlled vocabulary           | An authority record represents a disputed category and passes it on to other systems. |
+| [Case 4. The GND “Geschlecht” field](case-4.qmd)     | Structural bias in a data model | The model has limited or no means to represent certain identities.                    |
+| [Case 5. Photograph BSL 1001 G 1.1.13.2](case-5.qmd) | Sensitive content               | Publishing information in a digitized item can harm people or communities.            |
+
+::: {.callout-important title="Content note"}
+Cases 2 and 5 include a colonial, racist term imposed on someone by others and a photograph of a person displayed in a human exhibition. The screenshots mask part of the term. The linked original records show it in full.
+:::
+
+## Choosing a case
+
+- Archives may find cases 2 and 5 relevant.
+- Libraries may find cases 1 and 4 relevant.
+- Research projects that use linked data may find cases 3 and 4 relevant.
+- Museums and collections may find cases 1 and 5 relevant.
+
+Facilitators can find possible findings and discussion guidance for each case in the facilitator section.

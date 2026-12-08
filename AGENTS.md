@@ -40,7 +40,7 @@ Context is the scarce resource. Manage it.
 | `npm run release:prepare -- --tag vX.Y.Z` | Render, archive, and stage the site ZIP. Maintainer only.                                 |
 | `npm run lychee-check`                    | Link check. CI only.                                                                      |
 
-**Quarto.** [Quarto](https://quarto.org/docs/guide/) CLI 1.10.18, pinned in `quarto-publish.yml` and `release.yml`. Develop against the same version · [quarto-cli-mcp](https://github.com/maehr/quarto-cli-mcp) renders and inspects from an agent session. It builds a temporary project and rejects an outside path, so it writes nothing into this repository.
+**Quarto.** [Quarto](https://quarto.org/docs/guide/) CLI 1.11.9, pinned in `quarto-publish.yml` and `release.yml`. Develop against the same version · [quarto-cli-mcp](https://github.com/maehr/quarto-cli-mcp) renders and inspects from an agent session. It builds a temporary project and rejects an outside path, so it writes nothing into this repository.
 
 **PDF and DOCX.** Use [Typst](https://quarto.org/docs/output-formats/typst.html) with `format: typst`. It needs no TeX. The printable pages declare `html`, `typst`, and `docx`: `hands-on/metadaten-audit.qmd`, `hands-on/eigenes-beispiel.qmd`, `hands-on/fallbeispiele/fall-*.qmd`, and `nach-dem-kurs/transfer.qmd`.
 
@@ -83,6 +83,12 @@ Context is the scarce resource. Manage it.
 - `entwurf: true` in `_quarto.yml` marks every page as a draft. Set `entwurf: false` on a page only after the author review.
 - Each section directory sets `kicker` and `zielgruppe` in its `_metadata.yml`. The title block shows them as the kicker line. Do not add audience or draft callouts.
 - Link a handbook section only by an anchor that exists on the live handbook.
+
+**English edition.** `en/` is a separate Quarto project with `lang: en-US`. `npm run site:build` renders both projects into one `_site/` tree. Use `npm run preview:en` to edit.
+
+- Give each page an `alternate-page` link. Keep the German page and its English page in step when you add, rename, or remove a page.
+- Keep `en/_partials/title-block.html` identical to `_partials/title-block.html`.
+- Keep the English deck, its diagrams, and `en/input/slides.qmd` in step with the German deck. Run `npm run slides:pdf:en` after a deck change.
 
 **Deck.** `slides/folien.qmd` sets `brand: false`. Keep it, so `_brand.yml` does not change the deck. The slide map in `input/slides.qmd` links slide IDs (`folien.html#/<id>`). Update the map when a slide heading changes. `slides/folien.pdf` is committed. Run `npm run slides:pdf` after a deck change.
 

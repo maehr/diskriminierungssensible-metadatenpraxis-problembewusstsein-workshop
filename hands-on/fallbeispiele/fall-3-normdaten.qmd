@@ -1,4 +1,5 @@
 ---
+alternate-page: ../../en/hands-on/case-studies/case-3.html
 title: 'Fall 3: Kontrolliertes Vokabular und Normdaten'
 subtitle: Die Krim in Wikidata und auf Wikimedia Commons
 description: Ein normierter Datensatz bildet eine umstrittene Zugehörigkeit ab und gibt sie an verknüpfte Daten weiter.

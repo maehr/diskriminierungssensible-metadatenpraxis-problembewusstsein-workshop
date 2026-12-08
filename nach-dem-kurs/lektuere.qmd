@@ -1,4 +1,5 @@
 ---
+alternate-page: ../en/after/reading.html
 title: Weiterführende Lektüre
 description: Das Handbuch und ausgewählte Literatur zur Vertiefung nach dem Workshop.
 nocite: '@*'

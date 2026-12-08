@@ -1,4 +1,5 @@
 ---
+alternate-page: ../en/workshop/preparation.html
 title: Vorbereitung
 description: Was Kursleitende vor dem Workshop vorbereiten, ausdrucken und versenden.
 ---

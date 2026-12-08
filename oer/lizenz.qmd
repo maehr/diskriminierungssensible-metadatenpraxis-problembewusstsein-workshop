@@ -1,4 +1,5 @@
 ---
+alternate-page: ../en/oer/license.html
 title: Lizenz
 description: Lizenzen, Nachnutzungsbedingungen und Zitierhinweis der OER.
 ---

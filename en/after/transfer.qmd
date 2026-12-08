@@ -1,0 +1,38 @@
+---
+alternate-page: ../../nach-dem-kurs/transfer.html
+title: 'Transfer card'
+description: 'At the end of the workshop, identify what you will take into your own practice.'
+zielgruppe: For participants
+format:
+  html:
+    format-links:
+      - html
+      - text: Printable PDF
+        href: transfer.pdf
+        icon: file-pdf
+      - text: Editable DOCX
+        href: transfer.docx
+        icon: file-word
+  oer-typst:
+    fontsize: 11pt
+  oer-docx: default
+---
+
+Answer the first two questions. The third is optional.
+
+**1. What is one thing I will check in the future when working with data or metadata?**
+
+::: {.schreibfeld}
+:::
+
+**2. What is one thing we should discuss in our project or institution?**
+
+::: {.schreibfeld}
+:::
+
+**3. Optional. What specific change would I like to try?**
+
+::: {.schreibfeld}
+:::
+
+Further reading: [the handbook _Diskriminierungssensible Metadatenpraxis_ (in German)](https://maehr.github.io/diskriminierungsfreie-metadaten/).

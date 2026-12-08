@@ -1,0 +1,51 @@
+---
+alternate-page: ../../../hands-on/fallbeispiele/fall-3-normdaten.html
+title: 'Case 3. Controlled vocabularies and authority data'
+subtitle: 'Crimea in Wikidata and on Wikimedia Commons'
+description: 'An authority record describes a disputed territorial affiliation. Linked data carries that description into other systems.'
+format:
+  html:
+    format-links:
+      - html
+      - text: Printable PDF
+        href: case-3.pdf
+        icon: file-pdf
+      - text: Editable DOCX
+        href: case-3.docx
+        icon: file-word
+  oer-typst:
+    include-in-header:
+      text: |
+        #show table: set text(font: "Roboto Mono", size: 0.9em)
+  oer-docx: default
+---
+
+**Issue:** A standardized term can reproduce problematic categories or labels imposed by others. This case concerns a disputed category: the country to which a territory belongs.
+
+## Source material
+
+![Description and labels for the Wikidata item “Crimea” (Q7835), as shown in the screenshot.](../../slides/images/wikidata-q7835-1.png){fig-alt="Wikidata item Crimea (Q7835), with labels in several languages and the description “disputed between Ukraine (de jure) and Russia (de facto).”" width="100%"}
+
+![The “country” property of the Wikidata item “Crimea” (Q7835), as shown in the screenshot.](../../slides/images/wikidata-q7835-2.png){fig-alt="The country statements include Ukraine from 1991 (de jure), Russia from 2014 (de facto), the Soviet Union, the Russian Empire, and the Crimean Khanate." width="100%"}
+
+![The file “Map of the Crimea.png” on Wikimedia Commons (screenshot). Map: Maximilian Dörrbecker (Chumwa), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).](../../slides/images/commons-map-of-the-crimea.png){fig-alt="A Wikimedia Commons map of the Crimean peninsula shows cities, roads, and borders." width="100%"}
+
+The English description of the Wikidata item reads “Eastern European peninsula, in the Black Sea and Sea of Azov, disputed between Ukraine (de jure) and Russia (de facto).” The German description reads only “Halbinsel im nördlichen Schwarzen Meer” (peninsula in the northern Black Sea) (as of October 7, 2026). The “country” property lists several statements: Ukraine from 1991 (de jure), Russia from 2014 (de facto), the Soviet Union, the Russian Empire, and the Crimean Khanate.
+
+Original data: [Wikidata item Q7835](https://www.wikidata.org/wiki/Q7835) and [map on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Map_of_the_Crimea.png).
+
+## Context
+
+Wikidata is an open knowledge base maintained by its community. Many libraries, archives, museums, and research projects link their records for people and places to Wikidata. They use it as an authority file, carrying Wikidata statements into other systems.
+
+Wikidata records conflicting statements about Crimea and qualifies them as “de jure” or “de facto.” Linked items such as cities or administrative units do not always preserve that ambiguity. The map on Wikimedia Commons shows only one perspective.
+
+## Group task
+
+{{< include /_partials/arbeitsauftrag.qmd >}}
+
+**Questions for this case**
+
+- Who decides which statements about Crimea appear in Wikidata? What rules guide those decisions?
+- What happens when an institution links its place data to Q7835? Which statements carry over? Which are lost?
+- How can a record represent a disputed affiliation in a machine-readable form that people can understand and trace?

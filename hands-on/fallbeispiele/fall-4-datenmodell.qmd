@@ -1,4 +1,5 @@
 ---
+alternate-page: ../../en/hands-on/case-studies/case-4.html
 title: 'Fall 4: Struktureller Bias im Datenmodell'
 subtitle: Das Datenfeld «Geschlecht» in der GND
 description: Ein Datenmodell kann bestimmte Identitäten nicht oder nur unzureichend abbilden.

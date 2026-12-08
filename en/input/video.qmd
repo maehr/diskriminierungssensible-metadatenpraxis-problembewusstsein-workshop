@@ -1,0 +1,81 @@
+---
+alternate-page: ../../input/video.html
+title: Video
+description: A German-language recording of the workshop presentation with English chapters and a translated transcript.
+---
+
+The recording shows the presenters using the slide deck. Use it to supplement the live presentation or as an alternative when needed. A live presentation gives participants opportunities to ask questions and connect the examples to their own work.
+
+**Audio in German.** Read the [English transcript](transcript.qmd) alongside the video.
+
+```{=html}
+<div class="video-frame" id="video">
+  <video controls preload="metadata" playsinline poster="../assets/video/poster.jpg">
+    <source src="../assets/video/input.mp4#t=2.88" type="video/mp4">
+    <track kind="chapters" src="../media/chapters.vtt" srclang="en-US" label="Chapters" default>
+    Your browser cannot play this video. <a href="../assets/video/input.mp4">Download the video (MP4)</a>.
+  </video>
+</div>
+```
+
+## Overview
+
+| Detail     | Description                                                                      |
+| ---------- | -------------------------------------------------------------------------------- |
+| Duration   | 14 minutes, 40 seconds                                                           |
+| Recorded   | October 6, 2026                                                                  |
+| Audio      | German                                                                           |
+| File       | [MP4, 26 MB](../assets/video/input.mp4)                                          |
+| Slides     | [Slide deck](slides.qmd). The recording shows an earlier version with 55 slides. |
+| Speakers   | Moritz Mähr and Noëlle Schnegg                                                   |
+| Transcript | [English translation](transcript.qmd), organized by chapter                      |
+| Subtitles  | In preparation                                                                   |
+
+## Chapters
+
+Select a time to play that chapter. The chapters follow the sections of the slide deck. The [transcript](transcript.qmd) translates what the speakers say in each chapter.
+
+| Time                                      | Chapter                       | Speaker        |
+| ----------------------------------------- | ----------------------------- | -------------- |
+| [0:03](#video){.kapitel data-t="2.88"}    | Setting the scene             | Moritz Mähr    |
+| [0:41](#video){.kapitel data-t="40.88"}   | Data are not neutral          | Noëlle Schnegg |
+| [2:21](#video){.kapitel data-t="140.52"}  | Direct discrimination         | Noëlle Schnegg |
+| [3:15](#video){.kapitel data-t="195.40"}  | Indirect discrimination       | Noëlle Schnegg |
+| [3:56](#video){.kapitel data-t="236.44"}  | Structural discrimination     | Noëlle Schnegg |
+| [4:35](#video){.kapitel data-t="275.04"}  | Institutional discrimination  | Noëlle Schnegg |
+| [5:26](#video){.kapitel data-t="326.36"}  | Statistical discrimination    | Noëlle Schnegg |
+| [5:59](#video){.kapitel data-t="359.04"}  | Intersectional discrimination | Noëlle Schnegg |
+| [6:49](#video){.kapitel data-t="409.28"}  | What is bias?                 | Moritz Mähr    |
+| [7:40](#video){.kapitel data-t="460.44"}  | Data bias                     | Moritz Mähr    |
+| [10:53](#video){.kapitel data-t="652.80"} | Bias in algorithms            | Moritz Mähr    |
+| [11:49](#video){.kapitel data-t="708.64"} | User interaction bias         | Moritz Mähr    |
+| [14:31](#video){.kapitel data-t="871.00"} | Recap and sources             | Moritz Mähr    |
+
+```{=html}
+<script>
+document.querySelectorAll("a.kapitel[data-t]").forEach(function (link) {
+  link.addEventListener("click", function (event) {
+    var video = document.querySelector("#video video");
+    if (!video) return;
+    event.preventDefault();
+    video.currentTime = parseFloat(link.dataset.t);
+    video.scrollIntoView({ behavior: "smooth", block: "center" });
+    video.play();
+  });
+});
+</script>
+```
+
+## Ways to use the recording
+
+**Prepare participants**
+: Ask participants to watch the video before the workshop. Shorten the live presentation and use the extra time for group work.
+
+**Prepare facilitators**
+: Watch how the authors present the material as you prepare your own presentation.
+
+**Use the recording in place of a presenter**
+: If nobody can present, play the video or selected chapters. For a 60-minute workshop, the chapters through “What is bias?” are sufficient. Allow time for questions afterward.
+
+**Review and independent study**
+: Participants can revisit the concepts after the workshop. The video complements the [handbook (in German)](https://maehr.github.io/diskriminierungsfreie-metadaten/).

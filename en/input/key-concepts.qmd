@@ -1,0 +1,79 @@
+---
+alternate-page: ../../input/kernkonzepte.html
+title: Key concepts
+description: A brief guide to the concepts used in the presentation, with links to the handbook.
+bibliography: ../references.bib
+---
+
+These concepts give groups a shared vocabulary for their work. You need the **core knowledge** for the group work. The **reference** material is for further study, for example on your own. The definitions come from the [slide deck](slides.qmd). The [handbook (in German)](https://maehr.github.io/diskriminierungsfreie-metadaten/) discusses each concept in detail.
+
+## Data are not neutral
+
+_Core knowledge_
+
+Data and metadata may appear to represent reality objectively. Yet they reflect historically embedded power relations and norms. Each decision about how to model data and metadata rests on judgments about what matters. These judgments often remain invisible [@bowker1999].
+
+[Data are not neutral: Normativity (in German)](https://maehr.github.io/diskriminierungsfreie-metadaten/#sec-daten-sind-nicht-neutral-normativität)
+
+## Forms of discrimination
+
+_Core knowledge: direct, indirect, structural, institutional, and intersectional discrimination. Reference: statistical discrimination._
+
+Discrimination can be explicit or structural. The slide deck distinguishes six forms:
+
+Direct discrimination
+: A rule, decision, or action treats people unequally on the basis of a protected characteristic without a legitimate, proportionate justification.
+
+Indirect discrimination
+: Formally neutral criteria, methods, or rules systematically disadvantage certain groups in practice.
+
+Structural discrimination
+: Established practices of collecting, documenting, preserving, and providing access embed disadvantages.
+
+Institutional discrimination
+: The internal rules and routines of a particular memory institution systematically disadvantage certain groups.
+
+Statistical discrimination
+: When information is incomplete, decisions based on group averages disadvantage people whose characteristics differ from the group profile.
+
+Intersectional discrimination
+: Multiple dimensions of discrimination interact, as the next section explains.
+
+[Discrimination in and through data (in German)](https://maehr.github.io/diskriminierungsfreie-metadaten/#sec-diskriminierung-in-und-durch-daten)
+
+## Intersectionality
+
+_Core knowledge_
+
+Intersectionality is an analytical approach. It treats discrimination not as isolated phenomena but as intertwined relations of power and inequality that shape one another [@crenshaw1989; @collins2000]. Categories and data models often make certain groups invisible. People can fall between category A and category B and disappear from both.
+
+Intersectionality is an analytical perspective, not an additional metadata category. The analysis has implications for data models, workflows, and evaluation. For this reason, the [metadata audit](../hands-on/metadata-audit.qmd) has no separate row for it. It runs as a cross-cutting question through the steps Observe, Contextualize, and Decide.
+
+[Intersectionality (in German)](https://maehr.github.io/diskriminierungsfreie-metadaten/#sec-intersektionalitaet)
+
+## Bias
+
+_Core knowledge: what bias is and the three families. Reference: the 19 individual forms._
+
+Bias is a systematic deviation from an objective representation. It can arise in sources, data models, cataloging, authority data, workflows, and reuse. Formally correct metadata can still have discriminatory effects.
+
+The slide deck groups 19 forms of bias by where they arise [@mehrabi2021]:
+
+- **Data bias**, such as representation bias or historical bias.
+- **Bias in algorithms**, such as algorithmic bias or evaluation bias [@buolamwini_gender_2018].
+- **User interaction bias**, such as ranking bias or popularity bias [@noble_algorithms_2018].
+
+[Bias (in German)](https://maehr.github.io/diskriminierungsfreie-metadaten/#sec-verzerrungen-und-fehler-bias)
+
+## Historical terms
+
+_Core knowledge for the group work_
+
+Historical sources often contain discriminatory terms and categories. People describing them must weigh fidelity to the source and the ability to trace historical usage against the risk of harm or perpetuating discriminatory classifications. Groups practice weighing these considerations during the workshop.
+
+[Historical terms: Preserve or correct? (in German)](https://maehr.github.io/diskriminierungsfreie-metadaten/#sec-historische-begriffe)
+
+## References
+
+::: {#refs}
+:::
