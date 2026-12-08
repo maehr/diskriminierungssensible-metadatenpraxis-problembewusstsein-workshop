@@ -40,7 +40,7 @@ Context is the scarce resource. Manage it.
 | `npm run release:prepare -- --tag vX.Y.Z` | Render, archive, and stage the site ZIP. Maintainer only.                                 |
 | `npm run lychee-check`                    | Link check. CI only.                                                                      |
 
-**Quarto.** [Quarto](https://quarto.org/docs/guide/) CLI 1.10.18, pinned in `quarto-publish.yml` and `release.yml`. Develop against the same version · [quarto-cli-mcp](https://github.com/maehr/quarto-cli-mcp) renders and inspects from an agent session. It builds a temporary project and rejects an outside path, so it writes nothing into this repository.
+**Quarto.** [Quarto](https://quarto.org/docs/guide/) CLI 1.11.9, pinned in `quarto-publish.yml` and `release.yml`. Develop against the same version · [quarto-cli-mcp](https://github.com/maehr/quarto-cli-mcp) renders and inspects from an agent session. It builds a temporary project and rejects an outside path, so it writes nothing into this repository.
 
 **PDF and DOCX.** Use [Typst](https://quarto.org/docs/output-formats/typst.html) with `format: typst`. It needs no TeX. The printable pages declare `html`, `typst`, and `docx`: `hands-on/metadaten-audit.qmd`, `hands-on/eigenes-beispiel.qmd`, `hands-on/fallbeispiele/fall-*.qmd`, and `nach-dem-kurs/transfer.qmd`.
 
