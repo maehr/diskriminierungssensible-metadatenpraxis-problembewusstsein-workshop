@@ -73,7 +73,7 @@ jobs:
 
       - name: Render Quarto project
         if: steps.site.outputs.present == 'true'
-        run: quarto render
+        run: npm run site:build
 
       - name: Upload Pages artifact
         if: steps.site.outputs.present == 'true'

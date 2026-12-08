@@ -84,6 +84,12 @@ Context is the scarce resource. Manage it.
 - Each section directory sets `kicker` and `zielgruppe` in its `_metadata.yml`. The title block shows them as the kicker line. Do not add audience or draft callouts.
 - Link a handbook section only by an anchor that exists on the live handbook.
 
+**English edition.** `en/` is a separate Quarto project with `lang: en-US`. `npm run site:build` renders both projects into one `_site/` tree. Use `npm run preview:en` to edit.
+
+- Give each page an `alternate-page` link. Keep the German page and its English page in step when you add, rename, or remove a page.
+- Keep `en/_partials/title-block.html` identical to `_partials/title-block.html`.
+- Keep the English deck, its diagrams, and `en/input/slides.qmd` in step with the German deck. Run `npm run slides:pdf:en` after a deck change.
+
 **Deck.** `slides/folien.qmd` sets `brand: false`. Keep it, so `_brand.yml` does not change the deck. The slide map in `input/slides.qmd` links slide IDs (`folien.html#/<id>`). Update the map when a slide heading changes. `slides/folien.pdf` is committed. Run `npm run slides:pdf` after a deck change.
 
 **Video.** `assets/video/input.mp4` is a lossless cut of the raw recording. `assets/video/README.md` records the command. Never re-encode it. Keep `kapitel.vtt` and the chapter table in `input/video.qmd` in step.

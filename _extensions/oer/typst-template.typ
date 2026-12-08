@@ -104,7 +104,7 @@
           align: (left + bottom, right + bottom),
           text(font: "Play", weight: 700, size: 1.1em, fill: oer-accent-dark)[#if kicker != none { kicker }],
           text(size: 0.85em, weight: 500, fill: oer-muted)[
-            #if entwurf { text(fill: oer-accent-dark)[Entwurf] }
+            #if entwurf { text(fill: oer-accent-dark, if lang.starts-with("en") { [Draft] } else { [Entwurf] }) }
             #if entwurf and zielgruppe != none { h(0.8em) }
             #if zielgruppe != none { zielgruppe }
           ],

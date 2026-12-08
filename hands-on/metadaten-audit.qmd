@@ -1,4 +1,5 @@
 ---
+alternate-page: ../en/hands-on/metadata-audit.html
 title: Metadaten-Audit
 subtitle: Arbeitsblatt für die Gruppenarbeit
 description: Eine kompakte Arbeitsvorlage, die in fünf Schritten durch die Analyse eines Metadatensatzes führt.

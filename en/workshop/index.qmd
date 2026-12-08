@@ -1,0 +1,83 @@
+---
+alternate-page: ../../kurs/index.html
+title: Learning objectives and overview
+description: The purpose, audience, learning objectives, and structure of the workshop.
+---
+
+This guide introduces the workshop and its aims. The following pages cover preparation, three agendas, and facilitation.
+
+## Purpose
+
+The workshop builds awareness of discrimination in and through data and metadata. Participants identify problems in existing data practices, discuss them, and develop options they can justify in their own work. They practice weighing competing considerations and making decisions, not memorizing terminology. No single list of terms can resolve these questions in every context.
+
+## Audience
+
+- Researchers in the humanities and cultural studies
+- Staff at galleries, libraries, archives, and museums (GLAM institutions)
+- People who create, describe, transform, curate, publish, or reuse data or metadata
+
+Participants can attend without prior knowledge of discrimination-sensitive data practices. Familiarity with data, metadata, catalogs, collections, or research data is helpful.
+
+## Learning objectives
+
+By the end of the workshop, participants can:
+
+::: {.schritte}
+
+1. Explain why data and metadata are never neutral.
+2. Identify forms of discrimination, bias, and intersectional effects in examples.
+3. Examine existing metadata for provenance, context, description, and sensitive content.
+4. Discuss how names, categories, omissions, and modeling decisions might affect people.
+5. Propose and justify ways to address problematic metadata.
+6. Consider who should participate in metadata decisions.
+7. Identify at least one concrete implication for their research or institutional practice.
+
+:::
+
+## Key message
+
+People make decisions whenever they select, describe, categorize, contextualize, normalize, or reuse data. Those decisions also shape visibility, access, and documentation. Replacing terms with supposedly correct ones cannot address all these choices. Discrimination-sensitive metadata practices make the choices explicit and document the reasons behind them.
+
+## Structure
+
+The workshop has two parts. A short presentation introduces essential concepts. Participants spend most of the workshop analyzing specific examples together.
+
+**Part 1. Build awareness.** The [slides](../input/slides.qmd) cover four topics:
+
+- Introduction. Establish the topic, its relevance, and what participants can expect. The workshop offers no universal solutions.
+- Data are never neutral. People select, structure, and describe data. Categories and data models influence visibility and interpretation.
+- Forms of discrimination and intersectionality. Discrimination can be explicit or structural. Intersectionality offers a way to analyze how inequalities interact. Adding a metadata category does not achieve this.
+- Bias. Bias can arise in sources, data models, cataloging, authority data, workflows, and reuse. Formally correct metadata can still have discriminatory effects.
+
+**Part 2. Identify problems.** Groups analyze an example using the [metadata audit](../hands-on/metadata-audit.qmd). They consider:
+
+- Original cataloging and reuse
+- Contextualizing sources
+- Description and subject indexing
+- Decisions about retaining or correcting historical terms
+- Ways to handle sensitive and discriminatory content
+
+The [workshop tools](../tools/index.qmd) link each topic to a handbook checklist.
+
+## Workshop lengths
+
+| Length     | When to use it                                                 | Agenda                            |
+| ---------- | -------------------------------------------------------------- | --------------------------------- |
+| 60 minutes | A short session, such as a conference workshop                 | [60-minute agenda](agenda-60.qmd) |
+| 75 minutes | Standard workshop                                              | [75-minute agenda](agenda-75.qmd) |
+| 90 minutes | Extended session in which each group tries one proposed change | [90-minute agenda](agenda-90.qmd) |
+
+## Materials
+
+| Material                                                   | Audience                      | Download format |
+| ---------------------------------------------------------- | ----------------------------- | --------------- |
+| [Slides](../input/slides.qmd)                              | Facilitators                  | PDF             |
+| [Video](../input/video.qmd)                                | Facilitators and participants | MP4             |
+| [Metadata audit](../hands-on/metadata-audit.qmd)           | Participants                  | PDF, DOCX       |
+| [Bring your own example](../hands-on/your-own-example.qmd) | Participants                  | PDF, DOCX       |
+| [Case cards](../hands-on/case-studies/index.qmd)           | Participants                  | PDF, DOCX       |
+| [Case notes](case-notes.qmd)                               | Facilitators                  | –               |
+| [Transfer card](../after/transfer.qmd)                     | Participants                  | PDF, DOCX       |
+| [Content note](content-note.qmd)                           | Facilitators and participants | –               |
+
+Find all the files on the [materials page](../oer/materials.qmd).

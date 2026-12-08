@@ -1,0 +1,888 @@
+---
+title: "Discrimination-Sensitive Metadata Practices"
+
+authors:
+  - name: Moritz Mähr
+    orcid: 0000-0002-1367-1618
+    email: moritz.maehr@gmail.com
+    affiliation: University of Bern, Digital Humanities
+    roles:
+      - writing
+      - project management
+      - research data management
+    corresponding: true
+  - name: Noëlle Schnegg
+    orcid: 0009-0008-5207-6652
+    email: noelle.schnegg@sciencespo.fr
+    affiliation: Sciences Po
+    roles:
+      - writing
+      - data curation
+    corresponding: true
+lang: en-US
+brand: false
+format:
+  revealjs:
+    theme: [white, theme.scss]
+    width: 1600
+    height: 900
+    margin: 0.04
+    center: false
+    auto-stretch: false
+    slide-number: true
+    hash: true
+    transition: slide
+    embed-resources: true
+    code-copy: false
+---
+
+## Setting the scene {#setting-the-scene .shot}
+
+![](images/kb-dk-object488811.png){.shot-img fig-alt="Royal Danish Library digital collections: lithographic poster for the “Knie Völkerschau” (Knie ethnographic show), circa 1969."}
+
+::: {.source}
+[digitalesamlinger.kb.dk](https://digitalesamlinger.kb.dk/images/billed/2010/okt/billeder/object488811/en/)
+:::
+
+::: notes
+Setting the scene
+:::
+
+# Data are not neutral {#data-are-not-neutral .center}
+
+
+
+## Normativity {#normativity .bias}
+
+[[]{} [Foundation]{.tag}]{.term}
+
+:::: {.columns}
+::: {.column width="50%"}
+::: {.def}
+Data and metadata may appear to represent reality objectively. Yet historical power relations and normative orders shape them.
+:::
+
+Every way of modeling data and metadata, whether visual, textual, or structural, relies on normative choices that often remain invisible.
+:::
+::: {.column width="50%"}
+::: {.quote}
+“invisible hand of classification”
+
+[Bowker and Star 1999]{.cite}
+:::
+
+::: {.example}
+[“Technical neutrality”]{.label}
+Decisions about interfaces, data models, and standards can appear purely technical even when they express judgments about what should count.
+:::
+:::
+::::
+
+## Crimea in Wikidata: Labels {#crimea-in-wikidata-labels .shot}
+
+![](images/wikidata-q7835-1.png){.shot-img fig-alt="Wikidata item Crimea (Q7835), with multilingual labels and the description “disputed between Ukraine (de jure) and Russia (de facto).”"}
+
+::: {.source}
+[wikidata.org/wiki/Q7835](https://www.wikidata.org/wiki/Q7835)
+:::
+
+::: notes
+Data are not neutral
+:::
+
+## Crimea in Wikidata: Country {#crimea-in-wikidata-country .shot}
+
+![](images/wikidata-q7835-2.png){.shot-img fig-alt="Wikidata item Crimea (Q7835), country property: Ukraine from 1991 (de jure), Russia from 2014 (de facto), Soviet Union, Russian Empire, and Crimean Khanate."}
+
+::: {.source}
+[wikidata.org/wiki/Q7835](https://www.wikidata.org/wiki/Q7835)
+:::
+
+## Map of Crimea on Wikimedia Commons {#map-of-crimea-on-wikimedia-commons .shot}
+
+![](images/commons-map-of-the-crimea.png){.shot-img fig-alt="Wikimedia Commons file “Map of the Crimea.png” shows the peninsula with cities, roads, and borders."}
+
+::: {.source}
+[commons.wikimedia.org/wiki/File:Map_of_the_Crimea.png](https://commons.wikimedia.org/wiki/File:Map_of_the_Crimea.png)
+:::
+
+## The Crimea example {#the-crimea-example .bias}
+
+:::: {.columns}
+::: {.column width="50%"}
+[What the example shows]{.colhead}
+
+- Wikidata lists Crimea as part of Ukraine *de jure* and Russia *de facto*.
+- Many linked entities, including cities and administrative units, handle this distinction inconsistently or present only the Ukrainian perspective.
+- The map frames Crimea in terms of Ukrainian sovereignty. It largely omits alternative classifications, such as designating the “Republic of Crimea” as part of Russia.
+:::
+::: {.column width="50%"}
+[Putting this into practice]{.colhead}
+
+::: {.kern}
+1. Document modeling decisions transparently, including the schema, version, and scope.
+2. Provide parallel fields for different perspectives, such as *de jure* and *de facto* status or self-designations and external labels.
+3. Provide verifiable sources and provenance.
+4. Mark conflicts and uncertainties explicitly and in machine-readable form, including status, time period, and geographic scope.
+:::
+:::
+::::
+
+# Direct discrimination {#direct-discrimination .center}
+
+
+
+## Direct discrimination {#direct-discrimination-definition .bias}
+
+[[]{} [Discrimination · 1 / 6]{.tag}]{.term}
+
+:::: {.columns}
+::: {.column width="45%"}
+::: {.def}
+A rule, decision, or action constitutes **direct discrimination** when it treats people unequally based on a protected characteristic and lacks a legitimate, proportionate justification.
+:::
+
+:::
+::: {.column width="55%"}
+[Key elements]{.colhead}
+
+::: {.kern}
+1. **Unequal treatment:** A rule or practice explicitly treats people differently.
+2. **Connection to a characteristic:** Unequal treatment depends on an actual or attributed protected characteristic.
+3. **Lack of justification:** No legitimate, proportionate purpose justifies unequal treatment.
+:::
+:::
+::::
+
+## Basel-Stadt State Archives: BSL 1001 G 1.1.13.2 {#basel-stadt-state-archives-bsl-1001-g-1-1-13-2 .shot}
+
+![](images/staatsarchiv-bs-439319-26232.png){.shot-img fig-alt="Basel-Stadt State Archives digital reading room: photograph of a man climbing a pole, reference BSL 1001 G 1.1.13.2. The slide masks part of a racist colonial label in the title."}
+
+::: {.censor style="left:358px; top:-7px; width:67px; height:30px; font-size:20px; color:#0a5065;"}
+\*\*\*\*\*
+:::
+
+::: {.censor style="left:281px; top:74px; width:54px; height:24px; font-size:16px; color:#212121;"}
+\*\*\*\*\*
+:::
+
+::: {.source}
+[dls.staatsarchiv.bs.ch](https://dls.staatsarchiv.bs.ch/records/439319/26232/preview?context=%2Frecords%2F1007281)
+:::
+
+## Basel-Stadt State Archives: BSL 1001 N 2.13 {#basel-stadt-state-archives-bsl-1001-n-2-13 .shot}
+
+![](images/staatsarchiv-bs-1007281.png){.shot-img fig-alt="Basel-Stadt State Archives digital reading room: file BSL 1001 N 2.13 in the Völkerschauen (ethnographic shows) collection, dated 1883, by Taeschler-Signer, Basel. The slide masks part of a racist colonial label in the title."}
+
+::: {.censor style="left:210px; top:102px; width:79px; height:33px; font-size:23px; color:#212121;"}
+\*\*\*\*\*
+:::
+
+::: {.censor style="left:543px; top:368px; width:54px; height:23px; font-size:16px; color:#61758f;"}
+\*\*\*\*\*
+:::
+
+::: {.source}
+[dls.staatsarchiv.bs.ch](https://dls.staatsarchiv.bs.ch/records/1007281)
+:::
+
+# Indirect discrimination {#indirect-discrimination .center}
+
+
+
+## Indirect discrimination {#indirect-discrimination-definition .bias}
+
+[[]{} [Discrimination · 2 / 6]{.tag}]{.term}
+
+:::: {.columns}
+::: {.column width="45%"}
+::: {.def}
+**Indirect discrimination** occurs when formally neutral criteria, methods, or rules for collecting, selecting, describing, or interpreting historical data systematically disadvantage particular groups in practice.
+:::
+
+For example, routine procedures can further marginalize groups or practices that institutions already document poorly.
+
+:::
+::: {.column width="55%"}
+[Key elements]{.colhead}
+
+::: {.kern}
+1. **Formal neutrality:** At first glance, the criteria or processes appear to apply equally to everyone.
+2. **Disparate impact:** In practice, certain groups face systematic disadvantages.
+3. **Alternative design:** Other procedures or exceptions could meet the same professional standards with fewer disadvantages.
+:::
+:::
+::::
+
+## Élites suisses: Index des personnes {#elites-suisses-index-des-personnes .shot}
+
+![](images/elitessuisses-index-personnes.png){.shot-img fig-alt="Élites suisses person index, alphabetized by surname. Columns show Nom (surname), Prénom (first name), Dates, Mandats (mandates), and Projet (project)."}
+
+::: {.source}
+[elitessuisses.unil.ch](https://elitessuisses.unil.ch/indexPersonnes.php)
+:::
+
+::: notes
+The linked person index appears to list people alphabetically by “Nom” (last name). It has no separate field or filter for names at birth.
+
+Some database records do include names at birth. Examples include:
+
+Stefanie Engel (née Kirchhoff), elitessuisses.unil.ch
+
+Renée Noverraz (née Alivon), elitessuisses.unil.ch
+
+The home page also offers a general search for people and entities. It is unclear whether this search systematically indexes the “née …” field.
+
+To search publicly displayed names at birth, try Google or Bing:
+
+site:elitessuisses.unil.ch "née Müller"
+
+Or narrow the search to personal records:
+
+site:elitessuisses.unil.ch/p/ "née Müller"
+
+These searches can find names at birth that the database displays publicly.
+
+A further question is whether the database can systematically supply a list of women and their names at birth, for example as a CSV file.
+:::
+
+# Structural discrimination {#structural-discrimination .center}
+
+
+
+## Structural discrimination {#structural-discrimination-definition .bias}
+
+[[]{} [Discrimination · 3 / 6]{.tag}]{.term}
+
+:::: {.columns}
+::: {.column width="45%"}
+::: {.def}
+**Structural discrimination** arises from established practices of collecting, documenting, preserving, and providing access.
+:::
+
+Systems of archival arrangement, cataloging, and curation often reproduce patriarchal, colonial, and heteronormative perspectives.
+
+<!-- Many digital infrastructures base their language, usability, and standards on Western research traditions, marginalizing Indigenous and other non-Western perspectives. -->
+
+:::
+::: {.column width="55%"}
+[Key elements]{.colhead}
+
+::: {.kern}
+1. **Routines and infrastructure:** Disadvantages arise less from individual acts than from long-standing standards, processes, and classifications.
+2. **Cumulative effects and path dependence:** Small decisions reinforce each other over time and become hard to reverse.
+3. **Invisibility as the norm:** Inequalities persist when they appear to reflect the available data or practical necessity.
+:::
+:::
+::::
+
+## GND: The gender field {#gnd-the-gender-field .shot}
+
+![](images/dnb-gnd-geschlecht-1.png){.shot-img fig-alt="German National Library standards documentation: the GND “Geschlecht” field records a person’s gender in a standardized form."}
+
+::: {.source}
+[sta.dnb.de/doc/GND-DF-PERSON-GESCHLECHT](https://sta.dnb.de/doc/GND-DF-PERSON-GESCHLECHT)
+:::
+
+## GND: Gender codes {#gnd-gender-codes .shot}
+
+![](images/dnb-gnd-geschlecht-2.png){.shot-img fig-alt="GND documentation for the code subfield allows only “männlich” (male) and “weiblich” (female). Other values, such as intersex, can only be recorded as free text in another field."}
+
+::: {.source}
+[sta.dnb.de/doc/GND-DF-PERSON-GESCHLECHT](https://sta.dnb.de/doc/GND-DF-PERSON-GESCHLECHT)
+:::
+
+# Institutional discrimination {#institutional-discrimination .center}
+
+
+
+## Institutional discrimination {#institutional-discrimination-definition .bias}
+
+[[]{} [Discrimination · 4 / 6]{.tag}]{.term}
+
+:::: {.columns}
+::: {.column width="45%"}
+::: {.def}
+**Institutional discrimination** occurs when the internal rules and routines of a particular memory institution systematically disadvantage certain groups.
+:::
+
+It often intersects with structural discrimination.
+
+:::
+::: {.column width="55%"}
+[Key elements]{.colhead}
+
+::: {.kern}
+1. **Organization-specific rules:** Internal policies, responsibilities, budgets, and system choices produce disadvantages.
+2. **Recurring effects:** The effects recur, not by chance, because processes, roles, and management practices embed them.
+3. **Responsibility and governance:** Corrective measures require clear responsibilities, documentation, and decisions that others can review.
+:::
+:::
+::::
+
+## Bildindex: Genocide memorial, Ejmiacin {#bildindex-genocide-memorial-ejmiacin .shot}
+
+![](images/bildindex-obj20544407.png){.shot-img fig-alt="Bildindex der Kunst und Architektur: photograph of the genocide memorial in Ejmiacin (“Genozid-Denkmal, Ejmiacin”), Ejmiacin Cathedral (“Kathedrale Ejmiacin”), dated 1965. Record from Bildarchiv Foto Marburg."}
+
+::: {.source}
+[bildindex.de/document/obj20544407](https://www.bildindex.de/document/obj20544407)
+:::
+
+::: notes
+Institutional discrimination
+:::
+
+# Statistical discrimination {#statistical-discrimination .center}
+
+
+
+## Statistical discrimination {#statistical-discrimination-definition .bias}
+
+[[]{} [Discrimination · 5 / 6]{.tag}]{.term}
+
+:::: {.columns}
+::: {.column width="45%"}
+::: {.def}
+**Statistical discrimination** disadvantages individuals when decision-makers have incomplete information and rely on group averages.
+:::
+
+:::
+::: {.column width="55%"}
+[Key elements]{.colhead}
+
+::: {.kern}
+1. **Information asymmetry:** Decision-makers have less information about individuals than about groups and rely on group statistics.
+2. **Group attribution:** Decision-makers apply probabilities or averages to individuals.
+3. **Effect:** People who differ from the group profile face disadvantages.
+:::
+:::
+::::
+
+# Intersectional discrimination {#intersectional-discrimination .center}
+
+
+
+## Intersectionality {#intersectionality .bias}
+
+[[]{} [Discrimination · 6 / 6]{.tag}]{.term}
+
+:::: {.columns}
+::: {.column width="45%"}
+::: {.def}
+**Intersectionality** is an analytical approach. It treats discrimination not as isolated phenomena (for example, only sexism or only racism) but as intertwined relations of power and inequality that shape each other.
+:::
+
+::: {.example}
+[Beyond addition]{.label}
+Choices about categories, models, and descriptions can make particular groups **invisible in both category A and category B**. Adding up forms of discrimination misses how people disappear between categories (Crenshaw 1989; Collins 2000).
+:::
+:::
+::: {.column width="55%"}
+```{=html}
+{{< include diagrams/20-intersektionalitaet.svg >}}
+```
+:::
+::::
+
+::: notes
+Married or divorced women are more affected than unmarried women.
+:::
+
+## Intersectionality in metadata practice {#intersectionality-in-metadata-practice .bias}
+
+:::: {.columns}
+::: {.column width="50%"}
+[Where intersectional effects arise]{.colhead}
+
+- **Classification:** Facets or authority records can implicitly frame “women” as White and “Black people” as men.
+- **Retrieval:** Search functions and filters treat categories as independent. A search for “women” may primarily return records already well described in dominant contexts.
+- **Sources and description:** Historical records survive unevenly, and institutional collecting practices differ.
+:::
+::: {.column width="50%"}
+[Practical implications]{.colhead}
+
+::: {.kern}
+1. **Allow multiple categories:** Support combinations of categories in the system.
+2. **Check intersections:** Include combinations such as “women + minority language” in quality checks.
+3. **Balance detail and protection:** Combining more detailed characteristics can make it easier to identify individuals.
+:::
+:::
+::::
+
+::: notes
+Historical censuses record “sex” and “ethnicity” as separate variables. A single-axis analysis may suggest that women are well represented because many records are coded female. It may likewise suggest that Black people are visible because many records are coded Black. Examining the intersection can reveal that certain methods of collecting or analyzing data systematically underrepresent Black women. Examples include recording only heads of household, normalizing names, omitting occupations, and using residual categories such as “undetermined.”
+
+In practice, intersectionality has implications for the data model, workflows, and analysis that go beyond adding a tag.
+:::
+
+# Bias {#bias .center}
+
+[Bias and error in data, algorithms, and use]{.lead}
+
+## What is bias? {#what-is-bias .intro}
+
+:::: {.columns}
+::: {.column width="50%"}
+**Bias** is a systematic deviation from an objective representation.
+
+In research data, technical sources of bias include
+
+- unbalanced data selection,
+- stereotyped terminology, and
+- assumptions built into algorithms.
+
+Every historical account reflects selection and perspective.
+:::
+::: {.column width="50%"}
+[How bias differs from discrimination]{.colhead}
+
+::: {.cards style="--cols: 1;"}
+::: {.card}
+[Bias]{.card-title}
+
+primarily describes a distortion that we can identify in a technical or methodological process.
+:::
+
+::: {.card .accent}
+[Discrimination]{.card-title}
+
+refers to social disadvantages that people and groups experience within unequal power relations.
+:::
+:::
+
+::: {.example}
+A system can become statistically “fairer” while still discriminating if it perpetuates historically harmful categories, reproduces exclusions, or treats dominant user groups as the implicit norm (Buolamwini and Gebru 2018; Noble 2018).
+:::
+:::
+::::
+
+## Three families of bias {#three-families-of-bias}
+
+```{=html}
+{{< include diagrams/00-ueberblick.svg >}}
+```
+
+This taxonomy groups forms of bias by where they arise. Each form can occur independently.
+
+[Taxonomy adapted from Mehrabi et al. (2021)]{.note}
+
+# Data bias {#data-bias .center}
+
+
+
+[8 forms]{.lead}
+
+## Measurement bias {#measurement-bias .bias}
+
+[[]{} [Data · 1 / 8]{.tag}]{.term}
+
+:::: {.columns}
+::: {.column width="42%"}
+Bias arises when a variable is measured incorrectly, incompletely, or inappropriately.
+
+::: {.example}
+[Example 1]{.label}
+Digital editions often gauge the significance of a term by its frequency. OCR errors, such as misreading the historical long “ſ,” or inconsistent tagging can systematically distort the count.
+:::
+
+::: {.example}
+[Example 2]{.label}
+Recording gender in historical censuses: Digital databases often code the occupation “head of household” as male, systematically excluding women who headed households.
+:::
+:::
+::: {.column width="58%"}
+```{=html}
+{{< include diagrams/01-messfehler.svg >}}
+```
+:::
+::::
+
+## Omitted variable bias {#omitted-variable-bias .bias}
+
+[[]{} [Data · 2 / 8]{.tag}]{.term}
+
+:::: {.columns}
+::: {.column width="42%"}
+Omitting relevant variables from a model distorts the results.
+
+::: {.example}
+[Example]{.label}
+A network analysis of historical correspondence omits informal channels such as meetings and conversations. The resulting network can give a misleading picture of who communicated with whom.
+:::
+:::
+::: {.column width="58%"}
+```{=html}
+{{< include diagrams/02-auslassungsfehler.svg >}}
+```
+:::
+::::
+
+## Representation bias {#representation-bias .bias}
+
+[[]{} [Data · 3 / 8]{.tag}]{.term}
+
+:::: {.columns}
+::: {.column width="42%"}
+A sample may underrepresent places or demographic groups in the population.
+
+::: {.example}
+[Example]{.label}
+Digitized newspaper archives often concentrate on the urban or middle-class press. Workers’ newspapers, publications by marginalized groups, and newspapers in languages other than German can then disappear from research.
+:::
+:::
+::: {.column width="58%"}
+```{=html}
+{{< include diagrams/03-repraesentationsfehler.svg >}}
+```
+:::
+::::
+
+## Aggregation bias {#aggregation-bias .bias}
+
+[[]{} [Data · 4 / 8]{.tag}]{.term}
+
+:::: {.columns}
+::: {.column width="42%"}
+Results for a group are incorrectly generalized to individuals or subgroups.
+
+::: {.example}
+[Simpson’s Paradox]{.label}
+An overall trend can reverse within subgroups. *Example:* A method looks more successful overall even though it has a lower success rate in every subgroup.
+:::
+
+::: {.example}
+[Modifiable Areal Unit Problem (MAUP)]{.label}
+Results depend on how areas are grouped. *Example:* Combining all nineteenth-century “workers” hides regional differences between women textile workers in the Ruhr and agricultural laborers in East Prussia.
+:::
+:::
+::: {.column width="58%"}
+```{=html}
+{{< include diagrams/04-aggregationsfehler.svg >}}
+```
+:::
+::::
+
+## Sampling bias {#sampling-bias .bias}
+
+[[]{} [Data · 5 / 8]{.tag}]{.term}
+
+:::: {.columns}
+::: {.column width="42%"}
+Nonrandom sampling limits how far findings can be generalized.
+
+::: {.example}
+[Example]{.label}
+Oral history projects that interview only eyewitnesses who contact researchers tend to reach people who are politically active or well educated.
+:::
+:::
+::: {.column width="58%"}
+```{=html}
+{{< include diagrams/05-stichprobenfehler.svg >}}
+```
+:::
+::::
+
+## Longitudinal data fallacy {#longitudinal-data-fallacy .bias}
+
+[[]{} [Data · 6 / 8]{.tag}]{.term}
+
+:::: {.columns}
+::: {.column width="42%"}
+Comparing different cohorts in cross-sectional data can create the false impression of change over time.
+
+::: {.example}
+[Example]{.label}
+A comparison of Wikidata entries about historical figures across decades can mislead if it overlooks changes in recording rules or community practices.
+:::
+:::
+::: {.column width="58%"}
+```{=html}
+{{< include diagrams/06-laengsschnittfehler.svg >}}
+```
+:::
+::::
+
+## Historical bias {#historical-bias .bias}
+
+[[]{} [Data · 7 / 8]{.tag}]{.term}
+
+:::: {.columns}
+::: {.column width="42%"}
+Data can reflect existing social inequalities even when sampling is perfect.
+
+::: {.example}
+[Example]{.label}
+Digital repositories of historical demographic data reflect patriarchal structures. The low number of women in leadership positions is not a data error but a social reality.
+:::
+:::
+::: {.column width="58%"}
+```{=html}
+{{< include diagrams/07-historische-verzerrung.svg >}}
+```
+:::
+::::
+
+## Population bias {#population-bias .bias}
+
+[[]{} [Data · 8 / 8]{.tag}]{.term}
+
+:::: {.columns}
+::: {.column width="42%"}
+Platform users may differ from the target population, for example in demographic composition.
+
+::: {.example}
+[Example]{.label}
+Male, Western contributors write a disproportionate share of Wikidata entries about historians. This shapes who appears and how they are categorized.
+:::
+:::
+::: {.column width="58%"}
+```{=html}
+{{< include diagrams/08-populationsfehler.svg >}}
+```
+:::
+::::
+
+# Bias in algorithms {#bias-in-algorithms .center}
+
+
+
+[2 forms]{.lead}
+
+## Algorithmic bias {#algorithmic-bias .bias}
+
+[[]{} [Algorithms · 1 / 2]{.tag}]{.term}
+
+:::: {.columns}
+::: {.column width="42%"}
+Algorithm design choices, such as the choice of an optimization function, can introduce bias independently of bias in the data.
+
+::: {.example}
+[Example]{.label}
+A topic model of philosophical texts produces “topics” shaped by word lists and stop words. Nonspecialists may interpret them as meaningful intellectual themes.
+:::
+:::
+::: {.column width="58%"}
+```{=html}
+{{< include diagrams/09-algorithmischer-fehler.svg >}}
+```
+:::
+::::
+
+## Evaluation bias {#evaluation-bias .bias}
+
+[[]{} [Algorithms · 2 / 2]{.tag}]{.term}
+
+:::: {.columns}
+::: {.column width="42%"}
+Unsuitable or unbalanced benchmarks distort model evaluation.
+
+::: {.example}
+[Example]{.label}
+Historical named entity recognition models trained and tested mainly on twentieth-century sources perform poorly on medieval or early modern texts.
+:::
+:::
+::: {.column width="58%"}
+```{=html}
+{{< include diagrams/10-evaluationsfehler.svg >}}
+```
+:::
+::::
+
+# User interaction bias {#user-interaction-bias .center}
+
+
+
+[9 forms]{.lead}
+
+## Presentation bias {#presentation-bias .bias}
+
+[[]{} [User interaction · 1 / 9]{.tag}]{.term}
+
+:::: {.columns}
+::: {.column width="42%"}
+Visual emphasis, typography, and layout guide attention and interpretation before people assess the quality of the content.
+
+::: {.example}
+[Example]{.label}
+An archive catalog highlights unrestricted sources in color. These receive more clicks, drawing disproportionate attention away from sources with access restrictions.
+:::
+:::
+::: {.column width="58%"}
+```{=html}
+{{< include diagrams/11-darstellungsfehler.svg >}}
+```
+:::
+::::
+
+## Ranking bias {#ranking-bias .bias}
+
+[[]{} [User interaction · 2 / 9]{.tag}]{.term}
+
+:::: {.columns}
+::: {.column width="42%"}
+Sorting by clicks, citations, or metadata completeness gives higher-ranked items more attention. That attention reinforces the original ranking regardless of relevance.
+
+::: {.example}
+[Example]{.label}
+A museum portal sorts by “most viewed.” Colonial-era exhibits that gained early attention on social media dominate, while newly cataloged objects from the Global South receive little attention.
+:::
+:::
+::: {.column width="58%"}
+```{=html}
+{{< include diagrams/12-rangfolgenfehler.svg >}}
+```
+:::
+::::
+
+## Popularity bias {#popularity-bias .bias}
+
+[[]{} [User interaction · 3 / 9]{.tag}]{.term}
+
+:::: {.columns}
+::: {.column width="42%"}
+Popular items appear more often, increasing their popularity regardless of quality.
+
+::: {.example}
+[Example]{.label}
+A few highly active users dominate a crowdsourcing project on old manuscripts. The project adopts their readings disproportionately often.
+:::
+:::
+::: {.column width="58%"}
+```{=html}
+{{< include diagrams/13-popularitaetsfehler.svg >}}
+```
+:::
+::::
+
+## Emergent bias {#emergent-bias .bias}
+
+[[]{} [User interaction · 4 / 9]{.tag}]{.term}
+
+:::: {.columns}
+::: {.column width="42%"}
+Bias develops over time through interactions with users or changes in society.
+
+::: {.example}
+[Example]{.label}
+A digital edition of medieval charters initially serves textual scholars. Genealogists later use it for family history, increasing demand for name and place indexes. As the operators adapt metadata and search tools, detailed philological information, such as textual variants, is systematically marginalized.
+:::
+:::
+::: {.column width="58%"}
+```{=html}
+{{< include diagrams/14-emergenter-fehler.svg >}}
+```
+:::
+::::
+
+## Self-selection bias {#self-selection-bias .bias}
+
+[[]{} [User interaction · 5 / 9]{.tag}]{.term}
+
+:::: {.columns}
+::: {.column width="42%"}
+Bias arises when people select themselves to participate, for example in surveys.
+
+::: {.example}
+[Example]{.label}
+Families with high cultural capital are more likely to initiate projects to digitize private archives. Marginalized families participate less often.
+:::
+:::
+::: {.column width="58%"}
+```{=html}
+{{< include diagrams/15-selbstselektion.svg >}}
+```
+:::
+::::
+
+## Social bias {#social-bias .bias}
+
+[[]{} [User interaction · 6 / 9]{.tag}]{.term}
+
+:::: {.columns}
+::: {.column width="42%"}
+Social influences shape individual decisions.
+
+::: {.example}
+[Example]{.label}
+New contributors to collaborative transcription projects adopt experienced contributors’ reading habits and repeat their errors.
+:::
+:::
+::: {.column width="58%"}
+```{=html}
+{{< include diagrams/16-soziale-verzerrung.svg >}}
+```
+:::
+::::
+
+## Behavioral bias {#behavioral-bias .bias}
+
+[[]{} [User interaction · 7 / 9]{.tag}]{.term}
+
+:::: {.columns}
+::: {.column width="42%"}
+User behavior varies by platform, context, or time.
+
+::: {.example}
+[Example]{.label}
+Historians search more systematically, while nonspecialists often search for family names or dramatic events. These differences affect access counts.
+:::
+:::
+::: {.column width="58%"}
+```{=html}
+{{< include diagrams/17-verhaltensverzerrung.svg >}}
+```
+:::
+::::
+
+## Temporal bias {#temporal-bias .bias}
+
+[[]{} [User interaction · 8 / 9]{.tag}]{.term}
+
+:::: {.columns}
+::: {.column width="42%"}
+Changes in behavior or populations over time introduce bias.
+
+::: {.example}
+[Example]{.label}
+Search terms in archive catalogs fluctuate with public debates. Searches for “pandemic” in 2020–21, for instance, can skew long-term analyses.
+:::
+:::
+::: {.column width="58%"}
+```{=html}
+{{< include diagrams/18-zeitliche-verzerrung.svg >}}
+```
+:::
+::::
+
+## Content production bias {#content-production-bias .bias}
+
+[[]{} [User interaction · 9 / 9]{.tag}]{.term}
+
+:::: {.columns}
+::: {.column width="42%"}
+Differences in the structure, vocabulary, meaning, and syntax of user-generated content introduce bias.
+
+::: {.example}
+[Example]{.label}
+English dominates digital forums on the history of science. Other languages are underrepresented.
+:::
+:::
+::: {.column width="58%"}
+```{=html}
+{{< include diagrams/19-inhaltsproduktionsfehler.svg >}}
+```
+:::
+::::
+
+## Sources {#sources}
+
+::: {.refs}
+Moritz Mähr: *Diskriminierungssensible Metadatenpraxis* (in German). Chapter “Theorie: Schlüsselbegriffe und Konzepte” (Theory: Key terms and concepts), sections “Diskriminierung in und durch Daten” (Discrimination in and through data) and “Verzerrungen und Fehler (Bias)” (Bias and errors).\
+<https://maehr.github.io/diskriminierungsfreie-metadaten/#sec-theorie>
+
+Taxonomy: Mehrabi, Ninareh, Fred Morstatter, Nripsuta Saxena, Kristina Lerman, and Aram Galstyan. 2021. “A Survey on Bias and Fairness in Machine Learning.” *ACM Computing Surveys* 54 (6): 1–35. <https://doi.org/10.1145/3457607>
+
+Figures for Simpson’s paradox: Charig, C. R., D. R. Webb, S. R. Payne, and J. E. Wickham. 1986. “Comparison of Treatment of Renal Calculi by Open Surgery, Percutaneous Nephrolithotomy, and Extracorporeal Shockwave Lithotripsy.” *BMJ* 292 (6524): 879–82. <https://doi.org/10.1136/bmj.292.6524.879>
+
+The handbook bibliography lists the other works cited here (Bowker and Star 1999; Crenshaw 1989; Collins 2000; Buolamwini and Gebru 2018; Noble 2018).
+:::

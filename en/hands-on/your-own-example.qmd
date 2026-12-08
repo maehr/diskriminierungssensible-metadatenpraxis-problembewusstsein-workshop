@@ -1,0 +1,46 @@
+---
+alternate-page: ../../hands-on/eigenes-beispiel.html
+title: 'Bring your own example'
+subtitle: 'A guide to choosing metadata for the workshop'
+description: 'How to choose an example from your research or institution for the workshop.'
+format:
+  html:
+    format-links:
+      - html
+      - text: Printable PDF
+        href: your-own-example.pdf
+        icon: file-pdf
+      - text: Editable DOCX
+        href: your-own-example.docx
+        icon: file-word
+  oer-typst:
+    fontsize: 10.5pt
+  oer-docx: default
+---
+
+You will analyze an example in a group. You will get the most out of the workshop with an example from your own practice.
+
+## What to bring
+
+> If possible, bring a metadata record, catalog entry, or description from your research or institution. Choose an example that raises questions for you about names, categories, historical context, or sensitive content.
+
+## Suitable examples
+
+- A catalog entry, an entry in a finding aid, or a collection record.
+- Research data, such as a table of people, places, or categories.
+- A form, a data model, or a controlled vocabulary.
+- An object description, an exhibition label, or an abstract.
+
+Your example does not need to be obviously problematic. Even an unremarkable record can show the effects of a descriptive decision.
+
+## Prepare your example
+
+- Leave out confidential information.
+- Anonymize the example if necessary.
+- Bring a screenshot or a printout.
+- Note who created the example, when, and for what purpose.
+- If you do not have an example, use a case card. It serves the same purpose.
+
+## During the workshop
+
+Take two to three minutes to explain the context to your group. Then use the metadata audit to analyze the example together. Focus on the record and the practices that shaped it. Avoid judging the people who created it.

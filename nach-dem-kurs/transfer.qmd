@@ -1,4 +1,5 @@
 ---
+alternate-page: ../en/after/transfer.html
 title: Transfer-Karte
 description: Am Ende des Workshops formulieren Teilnehmende Konsequenzen für die eigene Praxis.
 format:

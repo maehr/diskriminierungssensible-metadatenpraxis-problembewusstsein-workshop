@@ -1,0 +1,54 @@
+---
+alternate-page: ../index.html
+title: Discrimination-Sensitive Metadata Practices
+subtitle: A hands-on workshop in 60, 75, or 90 minutes
+description: Everything you need to lead a workshop on discrimination-sensitive metadata practices.
+toc: false
+kicker: Open Educational Resource
+---
+
+This open educational resource (OER) contains the materials you need to run a 60-, 75-, or 90-minute workshop independently of the authors.
+
+Participants explore how data and metadata can reflect and perpetuate discrimination. They learn to recognize problems in existing practices, discuss their implications, and explain how they would respond in their own work.
+
+## Who is the workshop for?
+
+The workshop is for researchers in the humanities and cultural studies, staff in galleries, libraries, archives, and museums, and anyone who creates, describes, transforms, curates, publishes, or reuses data or metadata. You can take part without prior training in discrimination-sensitive data practices. Some familiarity with data, metadata, catalogs, collections, or research data is helpful.
+
+## Get started
+
+::: {.grid .einstieg}
+::: {.g-col-12 .g-col-md-6}
+::: {.card .p-3}
+
+### I’m facilitating
+
+Start with the [learning objectives and overview](workshop/index.qmd). Choose a [60-minute](workshop/agenda-60.qmd), [75-minute](workshop/agenda-75.qmd), or [90-minute](workshop/agenda-90.qmd) agenda. The [preparation guide](workshop/preparation.qmd) lists the materials to print.
+:::
+:::
+
+::: {.g-col-12 .g-col-md-6}
+::: {.card .p-3}
+
+### I’m participating
+
+If possible, bring [an example from your own work](hands-on/your-own-example.qmd). During the workshop, use the [metadata audit](hands-on/metadata-audit.qmd) or a [case card](hands-on/case-studies/index.qmd). At the end, use the [transfer card](after/transfer.qmd) to plan your next step.
+:::
+:::
+:::
+
+## Key message
+
+Replacing problematic terms with a list of supposedly correct terms cannot resolve discrimination in metadata. People decide what to select, describe, categorize, contextualize, and normalize. They also decide what others can find, access, and reuse, and how to document those decisions.
+
+The aim is to develop a reflective practice in which people can explain their decisions in context. The workshop makes no claim that metadata can be entirely free of discrimination.
+
+{{< include /_partials/content-note.qmd >}}
+
+## How the workshop relates to the handbook
+
+The [handbook (in German)](https://maehr.github.io/diskriminierungsfreie-metadaten/) provides definitions, background, and detailed checklists. This resource builds on it by giving facilitators a structure and activities for teaching the material.
+
+## What this resource is not
+
+The workshop offers a practical introduction to examining data and metadata practices. Its scope excludes certification, a comprehensive survey of discrimination research, and lists of permitted or prohibited terms. There is no universal set of solutions. Institutional guidelines and participation by affected communities remain essential.

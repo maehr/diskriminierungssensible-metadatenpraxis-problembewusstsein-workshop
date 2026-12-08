@@ -1,0 +1,63 @@
+---
+alternate-page: ../../arbeitshilfen/index.html
+title: Workshop tools
+description: Find handbook checklists for each workshop topic and step of the metadata audit.
+---
+
+The [handbook (in German)](https://maehr.github.io/diskriminierungsfreie-metadaten/) provides detailed checklists. The [metadata audit](../hands-on/metadata-audit.qmd) gives you a compact starting point. It does not replace the checklists. Use this page to find the handbook checklist that matches your topic or audit step.
+
+Use the checklists when you put decisions into practice during the 90-minute workshop or afterward in your own work.
+
+## Questions to ask about existing metadata {#sec-kritische-fragen}
+
+**Topic:** Original description and reuse.
+
+**When to use it:** Review metadata that others created before you adopt or reuse it.
+
+**In the audit:** Step B (Question) and the “Origin” and “Selection” rows.
+
+[Handbook section 2.1, Original description and reuse (in German)](https://maehr.github.io/diskriminierungsfreie-metadaten/#sec-21-primärerschliessung-vs.-nachnutzung)
+
+## Reuse {#sec-re-use}
+
+**Topic:** Original description and reuse.
+
+**When to use it:** Document the data or descriptions you took from other sources and the changes you made.
+
+**In the audit:** Step B (Question) and the “Documentation” row.
+
+[Handbook reuse checklist in section 2.1 (in German)](https://maehr.github.io/diskriminierungsfreie-metadaten/#sec-21-primärerschliessung-vs.-nachnutzung)
+
+## Contextualization {#sec-kontextualisierung}
+
+**Topic:** Placing sources in context.
+
+**When to use it:** Add the historical, social, and institutional context people need to understand a record.
+
+**In the audit:** Step C (Contextualize) and the “Context” and “Perspectives” rows.
+
+[Handbook section 2.2, Contextualizing sources (in German)](https://maehr.github.io/diskriminierungsfreie-metadaten/#sec-22-kontextualisierung-der-quellen)
+
+## Description {#sec-beschreibung}
+
+**Topic:** Description and subject indexing.
+
+**When to use it:** Write or revise titles, descriptions, and subject headings.
+
+**In the audit:** Step D (Decide) and the “Language” and “Intersectionality” rows.
+
+[Handbook section 3.2, Description and subject indexing (in German)](https://maehr.github.io/diskriminierungsfreie-metadaten/#sec-32-beschreibung-und-verschlagwortung)
+
+## Sensitive and discriminatory content {#sec-sensible-inhalte}
+
+**Topic:** Working with sensitive and discriminatory content.
+
+**When to use it:** Decide how to publish material that could harm people or communities. Options include adding context or a content note, changing the presentation, providing different levels of access, and reducing sensitive information. Document the decision.
+
+**In the audit:** Step D (Decide) and the “Sensitivity” and “Decision” rows.
+
+[Handbook section 5.2, Working with sensitive and discriminatory content (in German)](https://maehr.github.io/diskriminierungsfreie-metadaten/#sec-52-umgang-mit-sensiblen-und-diskriminierenden-inhalten)
+
+## All checklists
+
+The [handbook appendix (in German)](https://maehr.github.io/diskriminierungsfreie-metadaten/#sec-checkliste) brings the checklists together.

@@ -1,4 +1,5 @@
 ---
+alternate-page: ../en/input/video.html
 title: Video
 description: Die Videoaufzeichnung des Inputs als alternative oder ergänzende Inputform.
 ---

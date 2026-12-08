@@ -1,0 +1,106 @@
+---
+alternate-page: ../../input/transkript.html
+title: Video transcript
+description: An English translation of the German presentation, organized by chapter.
+---
+
+This transcript translates the spoken German in the [video recording](video.qmd). Use it to read along, search the presentation, or access the material without audio.
+
+::: {.callout-note title="About this transcript"}
+The German transcript is based on automatic speech recognition. Editors corrected recognition errors, punctuation, and capitalization while preserving the sequence of the spoken words. The speakers have not yet reviewed the transcript. This English translation retains the following editorial marks:
+
+- `[word]` indicates an editorial addition.
+- `[…]` indicates that the editors omitted words because the recognition output made no sense.
+- `[inaudible]` indicates that the speech recognition captured nothing or only fragments.
+
+:::
+
+The timestamps mark the start of each chapter in the video, not the start of individual sentences.
+
+## 0:03 · Setting the scene
+
+**Moritz Mähr:** Hello, everyone. My name is Moritz Mähr, and together with Noëlle Schnegg, I’m going to introduce you to discrimination-sensitive metadata practices. The example that got us thinking is this poster for the Circus Knie ethnographic show. This collection page presents it entirely without its racist context. We don’t think that should happen. So we’d like to help you recognize what discrimination and bias mean in GLAM institutions.
+
+## 0:41 · Data are not neutral
+
+**Noëlle Schnegg:** Right. I’ll start with the […]. And yes, data are not neutral, meaning they’re always normative. At first glance, they may look like objective representations of reality, but they’re usually, or [inaudible], embedded in historically established power relations and systems of norms.
+
+A very good example from Wikidata is Crimea. The entry says, “[…] peninsula in the Black Sea […] de jure and Russia de facto.” Now, if you look at the map and take a closer look at the different places, you’ll see that many linked items, like cities or administrative units, don’t consistently carry that ambiguity through, or simply reflect only the Ukrainian perspective. To sum up, […] just as an example of normativity in data.
+
+## 2:21 · Direct discrimination
+
+**Noëlle Schnegg:** Let’s move on to different forms of discrimination, starting with direct discrimination. A rule or decision, an action, is directly discriminatory if it treats people unequally because of a protected characteristic and that treatment has no legitimate, proportionate justification.
+
+As an example from the Basel-Stadt State Archives, we’ve brought this image of a boy climbing. You can see right away – we’ve masked it with asterisks – that the N-word appears in the metadata without comment or censorship, and this discrimination, this direct one, [inaudible] takes a closer look.
+
+## 3:15 · Indirect discrimination
+
+**Noëlle Schnegg:** Moving on to indirect discrimination. This happens when formally neutral criteria, methods, or rules for collecting, selecting, describing, and interpreting historical data systematically disadvantage certain groups in practice.
+
+Here we have an example of a name index that really only follows a patriarchal logic. That means if you try to look up a woman by the surname she used before marriage, you just don’t [find] her that way. You only get the man’s surname, or the husband’s, to be more precise. So that would be an example of indirect discrimination.
+
+## 3:56 · Structural discrimination
+
+**Noëlle Schnegg:** Let’s move straight on to structural discrimination. This refers to disadvantages embedded in established practices [inaudible] or in documentation. Next slide. We have an example here from [the GND]. The gender field has only two possible values.
+
+## 4:35 · Institutional discrimination
+
+**Noëlle Schnegg:** Now a few words on institutional discrimination. This happens when the internal structures and routines of a particular memory institution systematically disadvantage certain groups. In this case, the metadata description represents only the image archive’s perspective.
+
+## 5:26 · Statistical discrimination
+
+**Noëlle Schnegg:** Next, statistical discrimination. This describes the disadvantages individuals face when decisions are based on group averages because information is incomplete. This one is a little tricky because we don’t have an example here.
+
+## 5:59 · Intersectional discrimination
+
+**Noëlle Schnegg:** So if you [inaudible], right, this actually describes an analytical approach that understands discrimination not as isolated [inaudible], but as intertwined and mutually constitutive [relations of] power and inequality. You can see this illustrated in the diagram here.
+
+And then, in metadata practice, where these intersectional [inaudible]: in classification, for one, then in the logic of retrieval, and finally in the available sources and how they’re cataloged. Right, when the surviving records and institutional collecting practices are unevenly distributed.
+
+## 6:49 · What is bias?
+
+**Moritz Mähr:** Now let’s move on to bias. Bias has to do with distortions and errors. These can typically show up in data, in algorithms, or in user interfaces. As I said, bias means a systematic deviation from an objective representation. It’s a technical term that tries to describe what’s happening in the data.
+
+As I mentioned, there are three families of bias: data, algorithms, and user interaction. We’ll go through all three. They can occur independently, but they can also reinforce each other when they occur in sequence.
+
+## 7:40 · Data bias
+
+**Moritz Mähr:** There are eight forms of data bias. The first […] is very common. It’s measurement bias. It can happen for a simple reason, for example, when OCR doesn’t work properly and certain things aren’t reproduced correctly.
+
+Then there’s what’s called omitted variable bias, where only part of the overall population is recorded at all. That also happens very often in archives. The data are usually limited to what has survived in writing. The oral traditions, of course, are missing.
+
+Representation bias occurs when the sample you draw isn’t representative. For instance, you might favor certain types of sources or genres over other sources. Then you end up with only one type of source in the digitized archive.
+
+Aggregation bias occurs when you mix different kinds of data together. It’s especially a problem when the combined, aggregated data differ from the individual groups they come from.
+
+Sampling bias can occur when a sample isn’t selected randomly enough. That happens when you look for volunteers, for example. You usually sample the more motivated people more often.
+
+Then there’s the longitudinal data fallacy. The data can change systematically at a particular point because an institution changes its recording rules. When you look over a longer period, you get breaks you can’t explain, or that lead you to draw the wrong conclusions.
+
+Historical bias isn’t strictly a distortion in the data themselves. Certain biases already existed – or rather, certain inequalities existed historically – and we notice them today. In a sense, it isn’t a measurement error at all. The measurement was perfectly accurate, but the bias was already there.
+
+Population bias occurs when [inaudible].
+
+## 10:53 · Bias in algorithms
+
+**Moritz Mähr:** Fortunately, there are only two forms of bias in algorithms. The first is what we call algorithmic bias. For example, it occurs when you process the same corpus with different parameters and don’t properly adjust the parameters to the input material for each run.
+
+The serious error that often goes unnoticed is evaluation bias. For example, you run OCR on a collection, look at the results for twentieth-century documents, and you’re delighted. Meanwhile, none of the earlier documents were captured correctly, and you don’t even notice.
+
+## 11:49 · User interaction bias
+
+**Moritz Mähr:** Bias in user interaction also takes many forms, and it’s very common. The first is presentation bias. You draw people’s attention somewhere by highlighting something, and that obscures other things.
+
+There’s ranking bias. For example, you favor older exhibits because you say you’ve [sorted] them by clicks. But clicks are unevenly distributed. Older exhibits typically have more than newer ones.
+
+We have popularity bias, where users who interact a lot have more influence over how things are displayed. We also have emergent bias. That comes about through long-term interaction with users or through social change.
+
+There’s also self-selection bias. It’s like surveys again. People with a lot of cultural capital are more willing to take part in a survey than people with less cultural capital.
+
+We have social bias. Here it’s clearly social decisions – individual decisions are also distorted by social influences. We have behavioral bias, where differences in user behavior depending on the platform, context, or time produce different results, and that can also affect access statistics. That’s often quite intentional [inaudible].
+
+And then we have content production bias. For example, a language becomes established as a language of scholarship and gets preferential treatment as a result.
+
+## 14:31 · Recap and sources
+
+**Moritz Mähr:** Thank you very much for listening. That’s our short presentation on this topic.

@@ -1,4 +1,5 @@
 ---
+alternate-page: ../en/workshop/case-notes.html
 title: Hinweise zu den Fallkarten
 description: Mögliche Befunde, Handlungsoptionen und Moderationshinweise zu den fünf Fallkarten.
 ---

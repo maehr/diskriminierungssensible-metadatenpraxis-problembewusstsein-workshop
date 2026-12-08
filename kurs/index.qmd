@@ -1,4 +1,5 @@
 ---
+alternate-page: ../en/workshop/index.html
 title: Lernziele und Überblick
 description: Ziel, Zielgruppe, Lernziele und Aufbau des Workshops.
 ---

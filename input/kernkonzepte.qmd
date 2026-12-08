@@ -1,4 +1,5 @@
 ---
+alternate-page: ../en/input/key-concepts.html
 title: Kernkonzepte
 description: Die zentralen Begriffe des Inputs in Kurzform, mit Verweisen auf das Handbuch.
 bibliography: ../references.bib

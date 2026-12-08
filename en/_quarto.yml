@@ -1,0 +1,111 @@
+project:
+  type: website
+  render:
+    - index.qmd
+    - workshop/*.qmd
+    - input/*.qmd
+    - slides/slides.qmd
+    - hands-on/**/*.qmd
+    - tools/*.qmd
+    - after/*.qmd
+    - oer/*.qmd
+  resources:
+    - assets/video/input.mp4
+    - assets/video/poster.jpg
+    - media/chapters.vtt
+    - slides/slides.pdf
+
+lang: en-US
+entwurf: true
+draft-label: Draft
+alternate-label: Deutsch
+alternate-lang: de
+
+website:
+  title: Discrimination-Sensitive Metadata Practices
+  description: An open educational resource for a hands-on workshop on recognizing discrimination in and through data and metadata.
+  site-url: https://maehr.github.io/diskriminierungssensible-metadatenpraxis-problembewusstsein-workshop/en/
+  repo-url: https://github.com/maehr/diskriminierungssensible-metadatenpraxis-problembewusstsein-workshop
+  repo-subdir: en
+  repo-actions: [edit, issue]
+  favicon: assets/favicon.svg
+  open-graph: true
+  page-navigation: true
+  bread-crumbs: false
+  back-to-top-navigation: true
+  search:
+    type: overlay
+    show-item-context: true
+  navbar:
+    left:
+      - text: For facilitators
+        href: workshop/index.qmd
+      - text: For participants
+        href: hands-on/metadata-audit.qmd
+    right:
+      - text: Handbook (in German)
+        href: https://maehr.github.io/diskriminierungsfreie-metadaten/
+      - icon: github
+        href: https://github.com/maehr/diskriminierungssensible-metadatenpraxis-problembewusstsein-workshop
+        aria-label: GitHub repository
+  sidebar:
+    style: docked
+    contents:
+      - text: Home
+        href: index.qmd
+      - section: Facilitate a workshop
+        contents:
+          - workshop/index.qmd
+          - workshop/preparation.qmd
+          - workshop/agenda-60.qmd
+          - workshop/agenda-75.qmd
+          - workshop/agenda-90.qmd
+          - workshop/facilitation.qmd
+          - workshop/content-note.qmd
+          - workshop/case-notes.qmd
+      - section: Workshop presentation
+        contents:
+          - input/slides.qmd
+          - input/video.qmd
+          - input/transcript.qmd
+          - input/key-concepts.qmd
+      - section: Hands-on activities
+        contents:
+          - hands-on/metadata-audit.qmd
+          - hands-on/your-own-example.qmd
+          - section: Case studies
+            href: hands-on/case-studies/index.qmd
+            contents:
+              - hands-on/case-studies/case-1.qmd
+              - hands-on/case-studies/case-2.qmd
+              - hands-on/case-studies/case-3.qmd
+              - hands-on/case-studies/case-4.qmd
+              - hands-on/case-studies/case-5.qmd
+      - tools/index.qmd
+      - section: After the workshop
+        contents:
+          - after/transfer.qmd
+          - after/reading.qmd
+          - text: Handbook (in German)
+            href: https://maehr.github.io/diskriminierungsfreie-metadaten/
+      - section: Reuse this resource
+        contents:
+          - oer/license.qmd
+          - oer/materials.qmd
+          - oer/sources.qmd
+          - oer/feedback.qmd
+  page-footer:
+    left: >-
+      Content: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) ·
+      Code: [AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.html)
+    right: >-
+      Moritz Mähr and Noëlle Schnegg ·
+      [Handbook (in German)](https://maehr.github.io/diskriminierungsfreie-metadaten/)
+
+format:
+  html:
+    theme: [cosmo, brand, site.scss]
+    template-partials:
+      - _partials/title-block.html
+    toc: true
+    canonical-url: true

@@ -1,0 +1,63 @@
+---
+alternate-page: ../../kurs/ablauf-75.html
+title: 75-minute agenda
+description: The standard workshop schedule with facilitation notes for each activity.
+---
+
+The 75-minute agenda is the standard format. The [60-minute](agenda-60.qmd) and [90-minute](agenda-90.qmd) versions build on it.
+
+## Schedule
+
+| Time      | Activity                     | Purpose                                               |
+| --------- | ---------------------------- | ----------------------------------------------------- |
+| 0–5 min   | Opening and content note     | Set expectations and introduce the learning objective |
+| 5–20 min  | Presentation                 | Establish a shared vocabulary                         |
+| 20–25 min | Introduce the metadata audit | Explain the task and group work                       |
+| 25–50 min | Group work                   | Analyze an example                                    |
+| 50–65 min | Whole-group discussion       | Compare findings and decisions                        |
+| 65–72 min | Transfer activity            | Identify implications for participants’ own work      |
+| 72–75 min | Closing                      | Summarize the key message and share resources         |
+
+## Facilitation notes
+
+### 0–5 min · Opening and content note
+
+- Welcome participants and introduce the workshop objective.
+- Read the [content note](content-note.qmd) aloud. The deck has no separate slide for it.
+- Explain that participants will practice making decisions. There is no list of universally correct terms.
+
+### 5–20 min · Presentation
+
+- Show the slides marked for 75 minutes in the [slide guide](../input/slides.qmd#slide-guide).
+- Keep the presentation short. The examples prepare participants for group work.
+- As an alternative to presenting, show excerpts from the [video](../input/video.qmd).
+
+### 20–25 min · Introduce the metadata audit
+
+- Explain the five steps of the [metadata audit](../hands-on/metadata-audit.qmd): observe, question, contextualize, decide, and document.
+- [Form groups](preparation.qmd#forming-groups).
+- Ask groups with participant examples to choose one. Give other groups a [case card](../hands-on/case-studies/index.qmd).
+
+### 25–50 min · Group work
+
+- Ask groups to complete steps A through E on the worksheet.
+- Give time reminders. Groups should reach step D (decide) after about 15 minutes.
+- Visit each group. Ask about consequences, not about the correct term. Use the [facilitation questions](facilitation.qmd).
+- Ask each group to document at least one decision and its rationale in step E.
+
+### 50–65 min · Whole-group discussion
+
+- Give each group two to three minutes to present one finding and one decision.
+- Record decisions in four columns on a flip chart: **Change**, **Add**, **Keep**, and **Protect**.
+- Ask where groups made different decisions about similar problems. Which reasons and conditions explain the differences?
+- Make clear that several justified options can coexist.
+
+### 65–72 min · Transfer activity
+
+- Ask participants to complete the [transfer card](../after/transfer.qmd) individually.
+- Invite two or three people to share a response. Sharing is voluntary.
+
+### 72–75 min · Closing
+
+- Summarize the key message. Metadata reflects decisions. The aim is a practice that considers context and makes the reasoning behind each decision clear.
+- Point participants to the [handbook (in German)](https://maehr.github.io/diskriminierungsfreie-metadaten/), the [workshop tools](../tools/index.qmd), and this website.

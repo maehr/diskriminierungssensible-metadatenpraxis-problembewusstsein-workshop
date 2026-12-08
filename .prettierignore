@@ -10,3 +10,5 @@ _site/
 slides/folien.qmd
 # Pandoc template partials use $...$ syntax that Prettier must not reformat.
 _partials/*.html
+en/slides/slides.qmd
+en/_partials/title-block.html

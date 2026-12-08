@@ -33,3 +33,5 @@ Thumbs.db
 
 # Raw speech-recognition export of the recording. input/transkript.qmd holds the edited text.
 /Audio Transcript*.txt
+/en/.quarto/
+!en/_partials/title-block.html

@@ -1,0 +1,67 @@
+---
+alternate-page: ../../../hands-on/fallbeispiele/fall-2-historische-bezeichnung.html
+title: 'Case 2. Historical terminology'
+subtitle: 'File BSL 1001 N 2.13, State Archives of Basel-Stadt'
+description: 'A historical term is discriminatory today. Describing it raises questions about fidelity to the source and current descriptive practice.'
+format:
+  html:
+    format-links:
+      - html
+      - text: Printable PDF
+        href: case-2.pdf
+        icon: file-pdf
+      - text: Editable DOCX
+        href: case-2.docx
+        icon: file-word
+  oer-typst:
+    include-in-header:
+      text: |
+        #show table: set text(font: "Roboto Mono", size: 0.9em)
+  oer-docx: default
+---
+
+{{< include /_partials/content-note.qmd >}}
+
+**Issue:** A term carried over from the historical record is discriminatory today. How can a description remain faithful to the source while taking current descriptive practice into account?
+
+## Source material
+
+![File BSL 1001 N 2.13 in the digital reading room of the State Archives of Basel-Stadt (screenshot, term partly masked).](../../assets/images/fallkarten/staatsarchiv-bs-1007281-maskiert.png){fig-alt="The digital reading room shows file BSL 1001 N 2.13 in the Völkerschauen collection. The title contains a colonial, racist term imposed on the person it describes. Part of the word is masked." width="100%"}
+
+The record includes these entries. Five asterisks mask part of the term. Translations appear in parentheses.
+
+::: {.datensatz}
+
+| Field                                  | Value                                                                                         |
+| :------------------------------------- | :-------------------------------------------------------------------------------------------- |
+| Title                                  | \"Austral\*\*\*\*\* Bonny\"                                                                   |
+| Reference Code                         | BSL 1001 N 2.13                                                                               |
+| Stage                                  | Dossier (file)                                                                                |
+| Period of origin                       | 1883                                                                                          |
+| Type of item                           | Bild (image)                                                                                  |
+| Author                                 | Taeschler-Signer, Basel;                                                                      |
+| Anzahl (count)                         | 6                                                                                             |
+| Übergeordnete Einheiten (parent units) | “Völkerschauen”, “Fotokarten zur Ansicht” (human exhibitions, photographic cards for viewing) |
+
+:::
+
+Another record, BSL 1001 G 1.1.13.2, also includes the name “Bonny” in its title: Kletternder Maori \"Bonny\" [Austral\*\*\*\*\* \"Bonny\"]. The opening words mean “climbing Maori.”
+
+Original record: [State Archives of Basel-Stadt](https://dls.staatsarchiv.bs.ch/records/1007281).
+
+## Context
+
+The digital reading room of the State Archives of Basel-Stadt provides access to archival descriptions and digitized material. The file belongs to the unit “Völkerschauen.”
+
+{{< include /_partials/kontext-voelkerschauen.qmd >}}
+
+## Group task
+
+{{< include /_partials/arbeitsauftrag.qmd >}}
+
+**Questions for this case**
+
+- Where does the term appear? Consider the source, the archival title, and the search index.
+- What do the quotation marks in the title indicate? Is their meaning clear to users?
+- The two records handle the term differently. Which approach do you find more convincing? Why?
+- Who should help choose a new term?

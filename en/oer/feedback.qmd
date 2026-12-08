@@ -1,0 +1,31 @@
+---
+alternate-page: ../../oer/feedback.html
+title: Feedback and contributions
+description: Report an error, share feedback, or suggest a case card.
+---
+
+Facilitators and participants help improve this resource by sharing their experiences.
+
+## Give feedback
+
+Use the [GitHub issue templates (in German)](https://github.com/maehr/diskriminierungssensible-metadatenpraxis-problembewusstsein-workshop/issues/new/choose) to:
+
+- Share what worked during your workshop and what you would change.
+- Report a typo, broken link, or factual error.
+- Suggest a new case card based on an example from your field.
+
+You can also use the “Edit this page” and “Report an issue” links on the website.
+
+## Contribute
+
+Submit changes as a pull request. The [contribution guide](https://github.com/maehr/diskriminierungssensible-metadatenpraxis-problembewusstsein-workshop/blob/main/CONTRIBUTING.md) describes the process. The [code of conduct](https://github.com/maehr/diskriminierungssensible-metadatenpraxis-problembewusstsein-workshop/blob/main/CODE_OF_CONDUCT.md) applies to all contributions.
+
+New case cards are especially welcome. Include the following:
+
+- Source material and a link to the original record
+- Context for the example
+- A task for participants
+- Possible points for analysis
+- Notes for facilitators
+
+Use publicly accessible records. Mask discriminatory terms in screenshots unless participants need them for the analysis.

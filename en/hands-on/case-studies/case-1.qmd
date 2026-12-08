@@ -1,0 +1,60 @@
+---
+alternate-page: ../../../hands-on/fallbeispiele/fall-1-kontextualisierung.html
+title: 'Case 1. Missing context'
+subtitle: 'The “Knie Völkerschau” poster, Royal Danish Library, Copenhagen'
+description: 'Formally accurate metadata leaves essential historical context out of view.'
+format:
+  html:
+    format-links:
+      - html
+      - text: Printable PDF
+        href: case-1.pdf
+        icon: file-pdf
+      - text: Editable DOCX
+        href: case-1.docx
+        icon: file-word
+  oer-typst:
+    include-in-header:
+      text: |
+        #show table: set text(font: "Roboto Mono", size: 0.9em)
+  oer-docx: default
+---
+
+**Issue:** Formally accurate metadata leaves out essential historical or social context.
+
+## Source material
+
+![The “Knie Völkerschau” record in the Royal Danish Library’s Digital Collections (screenshot).](../../slides/images/kb-dk-object488811.png){fig-alt="The Royal Danish Library’s Digital Collections show the “Knie Völkerschau” lithograph on the left and its catalog record on the right." width="100%"}
+
+The record includes the following fields. English translations of the original values appear in parentheses.
+
+::: {.datensatz}
+
+| Field         | Value                                                                                                                                                                                                        |
+| :------------ | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Title         | Knie Völkerschau                                                                                                                                                                                             |
+| Resource type | Plakat (poster)                                                                                                                                                                                              |
+| Date created  | 1969?                                                                                                                                                                                                        |
+| Topic         | PL000012.tif                                                                                                                                                                                                 |
+| Comment       | Litografi, flerfarvet tryk : mål: 500 x 350 mm; flerfarvet tegning af tre håndværkere ved arbejdet (lithograph, multicolor print, dimensions 500 × 350 mm; multicolor drawing of three craftspeople at work) |
+| Is part of    | Billeder / Særudgivelser / Cirkus / Plakater (pictures / special publications / circus / posters)                                                                                                            |
+
+:::
+
+Original record: [Royal Danish Library](https://digitalesamlinger.kb.dk/images/billed/2010/okt/billeder/object488811/en/).
+
+## Context
+
+Circus Knie is a Swiss circus. The poster advertises one of its human exhibitions. The Royal Danish Library in Copenhagen holds the poster in its collection of circus posters.
+
+{{< include /_partials/kontext-voelkerschauen.qmd >}}
+
+## Group task
+
+{{< include /_partials/arbeitsauftrag.qmd >}}
+
+**Questions for this case**
+
+- What information would help someone recognize the poster as an advertisement for a human exhibition?
+- What does the description “tre håndværkere ved arbejdet” (three craftspeople at work) tell readers? What does it leave out?
+- Where should the context appear? Consider the description, a subject heading, or a separate note.

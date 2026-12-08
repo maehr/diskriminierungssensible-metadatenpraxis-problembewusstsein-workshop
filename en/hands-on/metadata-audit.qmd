@@ -1,0 +1,91 @@
+---
+alternate-page: ../../hands-on/metadaten-audit.html
+title: 'Metadata audit'
+subtitle: 'Worksheet for group work'
+description: 'A five-step guide to analyzing a metadata record.'
+raster: true
+format:
+  html:
+    format-links:
+      - html
+      - text: Printable PDF
+        href: metadata-audit.pdf
+        icon: file-pdf
+      - text: Editable DOCX
+        href: metadata-audit.docx
+        icon: file-word
+  oer-typst:
+    margin:
+      x: 1.5cm
+      y: 1.2cm
+    fontsize: 9.5pt
+    include-in-header:
+      text: |
+        #set page(flipped: true)
+        #set table(rows: (auto, 1.25cm))
+  oer-docx: default
+---
+
+**Our example:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+::: {.arbeitsblatt}
+
+| Review topic          | Guiding question                              | Finding | Possible action |
+| :-------------------- | :-------------------------------------------- | :------ | :-------------- |
+| **Origin**            | Where did the data and description come from? |         |                 |
+| **Selection**         | What is missing? What took priority?          |         |                 |
+| **Context**           | What historical or social context is missing? |         |                 |
+| **Language**          | Which terms or categories raise concerns?     |         |                 |
+| **Perspectives**      | Who describes whom? Who is missing?           |         |                 |
+| **Intersectionality** | Which intersections are hidden?               |         |                 |
+| **Sensitivity**       | What harm could publication or reuse cause?   |         |                 |
+| **Decision**          | What should we change, add, keep, or protect? |         |                 |
+| **Documentation**     | How can others trace our decision?            |         |                 |
+
+: {tbl-colwidths="[13,29,29,29]"}
+:::
+
+{{< pagebreak >}}
+
+## How to use the worksheet
+
+Use the metadata audit to examine your own example or a case card together. For a more detailed review, use the [handbook checklists (in German)](https://maehr.github.io/diskriminierungsfreie-metadaten/#sec-checkliste).
+
+Work through the five steps below. Choose the questions that help you fill in the worksheet for your example.
+
+**A. Observe**
+
+- What does the record describe?
+- What information does it include? What is missing?
+- Which categories does it use? Which terms stand out?
+- What seems self-evident or neutral?
+
+**B. Question**
+
+- Who created the metadata? When and for what purpose?
+- Did the creators reuse data or descriptions?
+- Which institutional decisions or standards shaped the record?
+- Where are there uncertainties or gaps?
+
+**C. Contextualize**
+
+- What historical, social, or institutional conditions shaped the object or source?
+- Who describes whom? What power relations matter here? Whose perspectives are missing?
+- What information do you need to interpret the data appropriately?
+
+**D. Decide**
+
+- What should you keep, add, or change?
+- Which terms need context? Which historical terms do you need to preserve?
+- Which names that people use for themselves or which alternative terms should you add?
+- Where should the record make uncertainty visible?
+- Does the material need a content note? Should access or presentation change?
+
+**E. Document**
+
+Record at least one decision. Answer each question:
+
+- What would we change, add, keep, or protect?
+- Why?
+- Who should help make this decision?
+- How should we document it?

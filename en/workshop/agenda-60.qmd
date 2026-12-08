@@ -1,0 +1,39 @@
+---
+alternate-page: ../../kurs/ablauf-60.html
+title: 60-minute agenda
+description: A short workshop with a condensed presentation and five priority questions.
+---
+
+Start with the detailed [75-minute agenda](agenda-75.qmd). This version shortens the presentation, group work, and whole-group discussion.
+
+## Schedule
+
+| Time      | Activity                        | Purpose                                               |
+| --------- | ------------------------------- | ----------------------------------------------------- |
+| 0–5 min   | Opening and content note        | Set expectations and introduce the learning objective |
+| 5–15 min  | Presentation (about 10 minutes) | Establish a shared vocabulary                         |
+| 15–18 min | Introduce the metadata audit    | Explain the task and group work                       |
+| 18–38 min | Group work (about 20 minutes)   | Analyze an example                                    |
+| 38–50 min | Whole-group discussion          | Compare key findings                                  |
+| 50–57 min | Transfer activity               | Identify implications for participants’ own work      |
+| 57–60 min | Closing                         | Summarize the key message and share resources         |
+
+## Changes to the 75-minute agenda
+
+- **Presentation.** Show only the slides marked for 60 minutes in the [slide guide](../input/slides.qmd#slide-guide).
+- **Group work.** Allow about 20 minutes. Use the priority questions below in place of the full audit.
+- **Whole-group discussion.** Focus on key findings. Ask each group to share one decision and explain its reasoning.
+
+## Priority questions
+
+Give groups these five questions. Ask them to record answers in the “Decision” and “Documentation” rows of the [metadata audit](../hands-on/metadata-audit.qmd).
+
+::: {.schritte}
+
+1. What seems problematic?
+2. Why is it problematic?
+3. What effects could it have?
+4. What would we change, add, keep, or protect?
+5. Why?
+
+:::

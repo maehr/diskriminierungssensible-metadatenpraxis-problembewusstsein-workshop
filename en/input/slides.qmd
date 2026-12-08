@@ -1,0 +1,93 @@
+---
+alternate-page: ../../input/slides.html
+title: Slides
+description: Workshop slides and a guide to selecting slides for each workshop length.
+zielgruppe: For facilitators
+---
+
+The deck introduces the main concepts in part 1 of the workshop. The standalone HTML file also works offline.
+
+- [Open the slides in full screen](../slides/slides.html){target="_blank"}
+- [Download the slides as a PDF](../slides/slides.pdf)
+
+```{=html}
+<iframe class="folien-embed" src="../slides/slides.html" title="Discrimination-Sensitive Metadata Practices slide deck" loading="lazy" allowfullscreen></iframe>
+```
+
+## Controls
+
+- Use the arrow keys to move between slides.
+- Press <kbd>S</kbd> to open the speaker view and notes.
+- Press <kbd>O</kbd> or <kbd>Esc</kbd> for an overview. Select a slide to skip ahead.
+
+## Slide guide {#slide-guide}
+
+Select a title to open that slide. Choose a sequence for your workshop.
+
+- **60 minutes:** Use the core slides for about 10 minutes of instruction.
+- **75 or 90 minutes:** Allow about 15 minutes for the core slides and examples. In the 90-minute workshop, use the extra time for group work, not for more theory.
+- **Independent study:** Use all slides, including the 19 forms of bias.
+
+| No. | Slide                                                                                                                    | 60 min | 75 and 90 min | Independent study |
+| --: | :----------------------------------------------------------------------------------------------------------------------- | :----: | :-----------: | :---------------: |
+|   1 | [Title slide](../slides/slides.html#/title-slide)                                                                        |   ✓    |       ✓       |         ✓         |
+|   2 | [Setting the scene](../slides/slides.html#/setting-the-scene)                                                            |   ✓    |       ✓       |         ✓         |
+|   3 | [Data are not neutral (section title)](../slides/slides.html#/data-are-not-neutral)                                      |   ✓    |       ✓       |         ✓         |
+|   4 | [Normativity](../slides/slides.html#/normativity)                                                                        |   ✓    |       ✓       |         ✓         |
+|   5 | [Crimea in Wikidata: Labels](../slides/slides.html#/crimea-in-wikidata-labels)                                           |        |       ✓       |         ✓         |
+|   6 | [Crimea in Wikidata: Country](../slides/slides.html#/crimea-in-wikidata-country)                                         |        |       ✓       |         ✓         |
+|   7 | [Map of Crimea on Wikimedia Commons](../slides/slides.html#/map-of-crimea-on-wikimedia-commons)                          |        |       ✓       |         ✓         |
+|   8 | [The Crimea example](../slides/slides.html#/the-crimea-example)                                                          |   ✓    |       ✓       |         ✓         |
+|   9 | [Direct discrimination (section title)](../slides/slides.html#/direct-discrimination)                                    |        |       ✓       |         ✓         |
+|  10 | [Direct discrimination](../slides/slides.html#/direct-discrimination-definition)                                         |   ✓    |       ✓       |         ✓         |
+|  11 | [Basel-Stadt State Archives: BSL 1001 G 1.1.13.2](../slides/slides.html#/basel-stadt-state-archives-bsl-1001-g-1-1-13-2) |        |       ✓       |         ✓         |
+|  12 | [Basel-Stadt State Archives: BSL 1001 N 2.13](../slides/slides.html#/basel-stadt-state-archives-bsl-1001-n-2-13)         |        |       ✓       |         ✓         |
+|  13 | [Indirect discrimination (section title)](../slides/slides.html#/indirect-discrimination)                                |        |       ✓       |         ✓         |
+|  14 | [Indirect discrimination](../slides/slides.html#/indirect-discrimination-definition)                                     |   ✓    |       ✓       |         ✓         |
+|  15 | [Élites suisses: Index des personnes](../slides/slides.html#/elites-suisses-index-des-personnes)                         |        |       ✓       |         ✓         |
+|  16 | [Structural discrimination (section title)](../slides/slides.html#/structural-discrimination)                            |        |       ✓       |         ✓         |
+|  17 | [Structural discrimination](../slides/slides.html#/structural-discrimination-definition)                                 |   ✓    |       ✓       |         ✓         |
+|  18 | [GND: The gender field](../slides/slides.html#/gnd-the-gender-field)                                                     |        |       ✓       |         ✓         |
+|  19 | [GND: Gender codes](../slides/slides.html#/gnd-gender-codes)                                                             |        |       ✓       |         ✓         |
+|  20 | [Institutional discrimination (section title)](../slides/slides.html#/institutional-discrimination)                      |        |       ✓       |         ✓         |
+|  21 | [Institutional discrimination](../slides/slides.html#/institutional-discrimination-definition)                           |   ✓    |       ✓       |         ✓         |
+|  22 | [Bildindex: Genocide memorial, Ejmiacin](../slides/slides.html#/bildindex-genocide-memorial-ejmiacin)                    |        |       ✓       |         ✓         |
+|  23 | [Statistical discrimination (section title)](../slides/slides.html#/statistical-discrimination)                          |        |       ✓       |         ✓         |
+|  24 | [Statistical discrimination](../slides/slides.html#/statistical-discrimination-definition)                               |        |       ✓       |         ✓         |
+|  25 | [Intersectional discrimination (section title)](../slides/slides.html#/intersectional-discrimination)                    |        |       ✓       |         ✓         |
+|  26 | [Intersectionality](../slides/slides.html#/intersectionality)                                                            |   ✓    |       ✓       |         ✓         |
+|  27 | [Intersectionality in metadata practice](../slides/slides.html#/intersectionality-in-metadata-practice)                  |        |       ✓       |         ✓         |
+|  28 | [Bias (section title)](../slides/slides.html#/bias)                                                                      |   ✓    |       ✓       |         ✓         |
+|  29 | [What is bias?](../slides/slides.html#/what-is-bias)                                                                     |   ✓    |       ✓       |         ✓         |
+|  30 | [Three families of bias](../slides/slides.html#/three-families-of-bias)                                                  |   ✓    |       ✓       |         ✓         |
+|  31 | [Data bias (section title)](../slides/slides.html#/data-bias)                                                            |        |               |         ✓         |
+|  32 | [Measurement bias](../slides/slides.html#/measurement-bias)                                                              |        |               |         ✓         |
+|  33 | [Omitted variable bias](../slides/slides.html#/omitted-variable-bias)                                                    |        |               |         ✓         |
+|  34 | [Representation bias](../slides/slides.html#/representation-bias)                                                        |        |               |         ✓         |
+|  35 | [Aggregation bias](../slides/slides.html#/aggregation-bias)                                                              |        |               |         ✓         |
+|  36 | [Sampling bias](../slides/slides.html#/sampling-bias)                                                                    |        |               |         ✓         |
+|  37 | [Longitudinal data fallacy](../slides/slides.html#/longitudinal-data-fallacy)                                            |        |               |         ✓         |
+|  38 | [Historical bias](../slides/slides.html#/historical-bias)                                                                |        |               |         ✓         |
+|  39 | [Population bias](../slides/slides.html#/population-bias)                                                                |        |               |         ✓         |
+|  40 | [Bias in algorithms (section title)](../slides/slides.html#/bias-in-algorithms)                                          |        |               |         ✓         |
+|  41 | [Algorithmic bias](../slides/slides.html#/algorithmic-bias)                                                              |        |               |         ✓         |
+|  42 | [Evaluation bias](../slides/slides.html#/evaluation-bias)                                                                |        |               |         ✓         |
+|  43 | [User interaction bias (section title)](../slides/slides.html#/user-interaction-bias)                                    |        |               |         ✓         |
+|  44 | [Presentation bias](../slides/slides.html#/presentation-bias)                                                            |        |               |         ✓         |
+|  45 | [Ranking bias](../slides/slides.html#/ranking-bias)                                                                      |        |               |         ✓         |
+|  46 | [Popularity bias](../slides/slides.html#/popularity-bias)                                                                |        |               |         ✓         |
+|  47 | [Emergent bias](../slides/slides.html#/emergent-bias)                                                                    |        |               |         ✓         |
+|  48 | [Self-selection bias](../slides/slides.html#/self-selection-bias)                                                        |        |               |         ✓         |
+|  49 | [Social bias](../slides/slides.html#/social-bias)                                                                        |        |               |         ✓         |
+|  50 | [Behavioral bias](../slides/slides.html#/behavioral-bias)                                                                |        |               |         ✓         |
+|  51 | [Temporal bias](../slides/slides.html#/temporal-bias)                                                                    |        |               |         ✓         |
+|  52 | [Content production bias](../slides/slides.html#/content-production-bias)                                                |        |               |         ✓         |
+|  53 | [Sources](../slides/slides.html#/sources)                                                                                |   ✓    |       ✓       |         ✓         |
+
+## Adapt the slides
+
+Edit the [Quarto source file](https://github.com/maehr/diskriminierungssensible-metadatenpraxis-problembewusstsein-workshop/blob/main/en/slides/slides.qmd). To hide a slide, add `visibility="hidden"` to its heading attributes, as in `## Measurement bias {.bias visibility="hidden"}`.
+
+The deck does not cover historical terms on separate slides. The [facilitator notes](../workshop/facilitation.qmd#historical-terms) frame historical terminology as a decision for group discussion.
+
+See [editable source files](../oer/sources.qmd) for instructions on rebuilding the deck.

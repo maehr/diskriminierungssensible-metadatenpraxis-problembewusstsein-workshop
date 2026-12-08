@@ -1,0 +1,12 @@
+::: {.callout-important title="Content note"}
+In this workshop, we analyze historical and contemporary examples that may contain discriminatory language, categories, or representations.
+
+We use these principles when working together:
+
+- We reproduce discriminatory terms only when we need them for analysis.
+- We avoid repeating harmful terms unnecessarily.
+- Everyone can decide whether to share personal experiences of discrimination.
+- Anyone may step away from a discussion.
+- We examine data practices and structures without passing moral judgment on individuals.
+
+:::

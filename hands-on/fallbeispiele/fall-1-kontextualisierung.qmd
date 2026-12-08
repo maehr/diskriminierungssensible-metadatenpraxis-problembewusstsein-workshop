@@ -1,4 +1,5 @@
 ---
+alternate-page: ../../en/hands-on/case-studies/case-1.html
 title: 'Fall 1: Fehlende Kontextualisierung'
 subtitle: Plakat «Knie Völkerschau», Königliche Bibliothek Kopenhagen
 description: Formal korrekte Metadaten lassen entscheidende historische Zusammenhänge unsichtbar.

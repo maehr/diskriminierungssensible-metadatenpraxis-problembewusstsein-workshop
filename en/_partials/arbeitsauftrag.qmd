@@ -1,0 +1,11 @@
+Analyze the material in five steps. Record your findings on the metadata audit worksheet.
+
+::: {.schritte}
+
+A) **Observe:** What does the record describe? What information is missing? Which categories or terms stand out? What seems self-evident or neutral?
+B) **Question:** Who created the metadata, when, and for what purpose? Which institutional decisions or standards shaped the record? Where are there uncertainties or gaps?
+C) **Contextualize:** Under what conditions did people create the source? Who describes whom? Whose perspectives are missing?
+D) **Decide:** What should you keep, add, change, or protect?
+E) **Document:** Record at least one decision. What would you change, add, keep, or protect? Why? Who should help make this decision? How should you document it?
+
+:::

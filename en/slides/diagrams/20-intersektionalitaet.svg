@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="dg" viewBox="0 0 800 600" role="img" aria-labelledby="dg20-t dg20-d" font-family="Inter, Helvetica Neue, Arial, sans-serif">
+<title id="dg20-t">Intersectionality: Where categories overlap</title>
+<desc id="dg20-d">Two circles represent women, implicitly read as White, and Black people, implicitly read as male. The highlighted intersection shows how Black women can disappear from both categories.</desc>
+<circle cx="290" cy="270" r="190" fill="#3F6FB0" fill-opacity="0.12" stroke="#3F6FB0" stroke-width="3"/>
+<circle cx="510" cy="270" r="190" fill="#C1557B" fill-opacity="0.12" stroke="#C1557B" stroke-width="3"/>
+<path d="M400,115.1 A190,190 0 0 1 400,424.9 A190,190 0 0 1 400,115.1 Z" fill="#B58A3A"/>
+<text x="205" y="228" font-size="26" font-weight="700" fill="#24303A" text-anchor="middle">“Women”</text>
+<text x="205" y="264" font-size="19" font-weight="400" fill="#5F6B76" text-anchor="middle">implicitly</text>
+<text x="205" y="290" font-size="19" font-weight="400" fill="#5F6B76" text-anchor="middle">read as</text>
+<text x="205" y="316" font-size="19" font-weight="400" fill="#5F6B76" text-anchor="middle">“White”</text>
+<text x="595" y="214" font-size="26" font-weight="700" fill="#24303A" text-anchor="middle">“Black</text>
+<text x="595" y="246" font-size="26" font-weight="700" fill="#24303A" text-anchor="middle">people”</text>
+<text x="595" y="282" font-size="19" font-weight="400" fill="#5F6B76" text-anchor="middle">implicitly</text>
+<text x="595" y="308" font-size="19" font-weight="400" fill="#5F6B76" text-anchor="middle">read as</text>
+<text x="595" y="334" font-size="19" font-weight="400" fill="#5F6B76" text-anchor="middle">“male”</text>
+<text x="400" y="262" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="middle">Black</text>
+<text x="400" y="290" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="middle">women</text>
+<text x="400" y="510" font-size="24" font-weight="400" text-anchor="middle"><tspan fill="#24303A" font-weight="400">Invisible in either category:</tspan></text>
+<text x="400" y="544" font-size="24" font-weight="400" text-anchor="middle"><tspan fill="#8A6422" font-weight="700">falling between the categories</tspan></text>
+<text x="400" y="584" font-size="18" font-weight="400" fill="#5F6B76" text-anchor="middle">After Crenshaw 1989</text>
+</svg>

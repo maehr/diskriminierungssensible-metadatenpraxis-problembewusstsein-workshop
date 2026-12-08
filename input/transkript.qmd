@@ -1,4 +1,5 @@
 ---
+alternate-page: ../en/input/transcript.html
 title: Transkript des Videos
 description: Das gesprochene Wort des Videos zum Input, nach Kapiteln gegliedert.
 ---

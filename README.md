@@ -8,7 +8,7 @@ Diese Open Educational Resource (OER) enthält alle Materialien für einen 60- b
 
 **Website:** <https://maehr.github.io/diskriminierungssensible-metadatenpraxis-problembewusstsein-workshop/>
 
-> **English summary.** This repository holds an open educational resource in German. It supports a 60 to 90 minute hands-on workshop on discrimination-sensitive metadata practice for researchers and GLAM staff. It contains a facilitator guide, schedules for three formats, a slide deck, a metadata audit worksheet, five case cards and a transfer card. The website is built with Quarto.
+> **English summary.** This repository contains the German workshop and its [US English edition](https://maehr.github.io/diskriminierungssensible-metadatenpraxis-problembewusstsein-workshop/en/). It supports a 60 to 90 minute hands-on workshop on discrimination-sensitive metadata practice for researchers and GLAM staff. It contains a facilitator guide, schedules for three formats, a slide deck, a metadata audit worksheet, five case cards and a transfer card. The website is built with Quarto.
 
 ## Inhalt
 
@@ -48,7 +48,8 @@ Voraussetzungen: [Quarto](https://quarto.org/docs/get-started/) 1.10, [Node.js](
 ```bash
 npm ci            # Node-Werkzeuge und Git-Hooks installieren
 uv sync           # Python-Werkzeuge installieren
-npm run preview   # Vorschau mit Live-Reload starten
+npm run preview      # Deutsche Vorschau starten
+npm run preview:en   # Englische Vorschau starten
 npm run check     # Formatierung und Linting prüfen
 ```
 

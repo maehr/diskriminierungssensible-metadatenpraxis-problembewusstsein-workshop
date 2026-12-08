@@ -1,4 +1,5 @@
 ---
+alternate-page: ../en/workshop/content-note.html
 title: Content Note
 description: Eine wiederverwendbare Content Note für Einladung, Einstieg und Fallkarten.
 ---

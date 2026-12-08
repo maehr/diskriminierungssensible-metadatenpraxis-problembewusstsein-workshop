@@ -1,4 +1,5 @@
 ---
+alternate-page: ../en/oer/feedback.html
 title: Feedback und Beiträge
 description: Wie Sie Fehler melden, Rückmeldungen geben und neue Fallkarten vorschlagen.
 ---

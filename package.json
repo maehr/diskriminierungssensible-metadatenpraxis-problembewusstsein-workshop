@@ -15,13 +15,15 @@
     "format": "prettier --write . && uv run ruff format scripts",
     "prepare": "prek install --hook-type pre-commit --hook-type commit-msg",
     "preview": "quarto preview",
-    "site:build": "quarto render",
+    "site:build": "quarto render && (cd en && quarto render) && mkdir -p _site/en && cp -R en/_site/. _site/en/",
     "site:archive": "uv run python scripts/release_site_archive.py",
     "release:prepare": "npm run site:build && npm run site:archive -- --stage",
     "slides:pdf": "npx --yes decktape@3.16.1 reveal --size 1600x900 _site/slides/folien.html slides/folien.pdf",
     "changelog": "git-cliff --config cliff.toml",
     "changelog:unreleased": "git-cliff --config cliff.toml --unreleased --strip all",
-    "lychee-check": "lychee --config .lycheerc.toml './**/*.md' './**/*.qmd'"
+    "lychee-check": "lychee --config .lycheerc.toml './**/*.md' './**/*.qmd'",
+    "preview:en": "cd en && quarto preview",
+    "slides:pdf:en": "npx --yes decktape@3.16.1 reveal --size 1600x900 en/_site/slides/slides.html en/slides/slides.pdf"
   },
   "devDependencies": {
     "@j178/prek": "0.5.5",

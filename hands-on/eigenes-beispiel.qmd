@@ -1,4 +1,5 @@
 ---
+alternate-page: ../en/hands-on/your-own-example.html
 title: Eigenes Beispiel verwenden
 subtitle: Bring-your-own-Metadata-Anleitung
 description: Wie Teilnehmende ein eigenes Beispiel aus Forschung oder Institution in den Workshop mitbringen.

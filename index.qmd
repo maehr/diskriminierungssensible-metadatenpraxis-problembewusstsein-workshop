@@ -1,4 +1,5 @@
 ---
+alternate-page: en/index.html
 title: Diskriminierungssensible Metadatenpraxis
 subtitle: Ein Hands-on-Kurs in 60, 75 oder 90 Minuten
 description: >-

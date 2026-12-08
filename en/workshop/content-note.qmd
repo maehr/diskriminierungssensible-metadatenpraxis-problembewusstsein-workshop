@@ -1,0 +1,23 @@
+---
+alternate-page: ../../kurs/content-note.html
+title: Content note
+description: A reusable content note for invitations, the opening session, and case cards.
+---
+
+The content note tells participants that the workshop uses discriminatory material and explains how to work with it. Use the text as written or adapt it to your setting.
+
+{{< include /_partials/content-note.qmd >}}
+
+## When to use the content note
+
+::: {.schritte}
+
+1. **In the invitation.** Give participants advance notice about the material.
+2. **At the start.** Read the note aloud in the first five minutes.
+3. **Before sensitive cases.** The [historical term](../hands-on/case-studies/case-2.qmd) and [sensitive content](../hands-on/case-studies/case-5.qmd) cards already include the note.
+
+:::
+
+## How these materials handle discriminatory terms
+
+These materials reproduce discriminatory terms only where needed for analysis. The case card screenshots partially mask a racist term. The cards link to the original records, where the term appears in full.
