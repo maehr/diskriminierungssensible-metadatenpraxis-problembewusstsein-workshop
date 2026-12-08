@@ -25,7 +25,7 @@ The timestamps mark the start of each chapter in the video, not the start of ind
 
 **Noëlle Schnegg:** Right. I’ll start with the […]. And yes, data are not neutral, meaning they’re always normative. At first glance, they may look like objective representations of reality, but they’re usually, or [inaudible], embedded in historically established power relations and systems of norms.
 
-A very good example from Wikidata is Crimea. The entry says, “[…] peninsula in the Black Sea […] de jure and Russia de facto.” Now, if you look at the map and take a closer look at the different places, you’ll see that many linked items, like cities or administrative units, don’t consistently carry that ambiguity through, or simply reflect only the Ukrainian perspective. To sum up, […] just as an example of normativity in data.
+A very good example from Wikidata is Crimea. The entry says, “[Eastern] European peninsula in the Black Sea [and Sea of Azov, disputed between Ukraine] de jure and Russia de facto.” Now, if you look at the map and take a closer look at the different places, you’ll see that many linked items, like cities or administrative units, don’t consistently carry that ambiguity through, or simply reflect only the Ukrainian perspective. To sum up, […] just as an example of normativity in data.
 
 ## 2:21 · Direct discrimination
 

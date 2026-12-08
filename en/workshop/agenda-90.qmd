@@ -39,7 +39,7 @@ Ask each group to choose at least one task:
 
 ## Presentation
 
-Give each group three to four minutes to present:
+With up to four groups, give each group at most three minutes, including questions. With more groups, choose a format based on the number of groups (see [Discussion with many groups](facilitation.qmd#many-groups)). Each presentation shows:
 
 ::: {.schritte}
 

@@ -45,6 +45,10 @@ The aim is to develop a reflective practice in which people can explain their de
 
 {{< include /_partials/content-note.qmd >}}
 
+## Feedback
+
+Have you run or attended the workshop? Write to us at <moritz.maehr@gmail.com>. The [feedback and contributions](oer/feedback.qmd) page lists other ways to respond.
+
 ## How the workshop relates to the handbook
 
 The [handbook (in German)](https://maehr.github.io/diskriminierungsfreie-metadaten/) provides definitions, background, and detailed checklists. This resource builds on it by giving facilitators a structure and activities for teaching the material.

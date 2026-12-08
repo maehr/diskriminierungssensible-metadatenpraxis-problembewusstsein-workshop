@@ -50,6 +50,7 @@ Personal examples help participants apply what they learn, but can also raise un
 ## Forming groups
 
 - Form groups of three to five.
+- As a guideline, up to about 20 participants make up to four groups. Then every group can present in the whole-group discussion. With more groups, choose a shorter discussion format (see [Discussion with many groups](facilitation.qmd#many-groups)).
 - Distribute participants who brought examples across the groups. Give a case card to each group without an example.
 - Consider your purpose when forming groups. Mixing researchers and GLAM practitioners brings different perspectives together. Grouping colleagues allows a closer discussion of institutional conditions.
 - Ask each group to choose a timekeeper and a note-taker.

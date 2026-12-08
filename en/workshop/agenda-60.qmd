@@ -4,7 +4,16 @@ title: 60-minute agenda
 description: A short workshop with a condensed presentation and five priority questions.
 ---
 
-Start with the detailed [75-minute agenda](agenda-75.qmd). This version shortens the presentation, group work, and whole-group discussion.
+The short format fits a tight time slot, such as a conference session. Its presentation, group work, and whole-group discussion are shorter than in the [75-minute](agenda-75.qmd) and [90-minute](agenda-90.qmd) agendas. This page contains everything you need to run the workshop.
+
+## Materials
+
+- [Slides](../input/slides.qmd): only the slides for 60 minutes (see the [slide guide](../input/slides.qmd#slide-guide))
+- [Metadata audit](../hands-on/metadata-audit.qmd): one sheet per group
+- [Case cards](../hands-on/case-studies/index.qmd): for groups without their own example
+- [Transfer card](../after/transfer.qmd): one per person
+- [Content note](content-note.qmd): to read aloud
+- A flip chart with four columns: **Change**, **Add**, **Keep**, and **Protect**
 
 ## Schedule
 
@@ -18,15 +27,28 @@ Start with the detailed [75-minute agenda](agenda-75.qmd). This version shortens
 | 50–57 min | Transfer activity               | Identify implications for participants’ own work      |
 | 57–60 min | Closing                         | Summarize the key message and share resources         |
 
-## Changes to the 75-minute agenda
+## Facilitation notes
 
-- **Presentation.** Show only the slides marked for 60 minutes in the [slide guide](../input/slides.qmd#slide-guide).
-- **Group work.** Allow about 20 minutes. Use the priority questions below in place of the full audit.
-- **Whole-group discussion.** Focus on key findings. Ask each group to share one decision and explain its reasoning.
+### 0–5 min · Opening and content note
 
-## Priority questions
+- Welcome participants and introduce the workshop objective.
+- Read the [content note](content-note.qmd) aloud.
+- Make clear that the workshop gives no list of correct terms. Participants practice making decisions.
 
-Give groups these five questions. Ask them to record answers in the “Decision” and “Documentation” rows of the [metadata audit](../hands-on/metadata-audit.qmd).
+### 5–15 min · Presentation
+
+- Show only the slides marked for 60 minutes in the [slide guide](../input/slides.qmd#slide-guide). In the video, they take just under 4 minutes. With explanations and questions, 10 minutes is enough.
+- Keep the presentation short. Group work needs only the basic concepts: data are never neutral, forms of discrimination, intersectionality, and bias.
+
+### 15–18 min · Introduce the metadata audit
+
+- Form groups of three to five (see [Preparation](preparation.qmd#forming-groups)).
+- Ask groups with participant examples to choose one. Give other groups a case card.
+- Explain the task. Groups answer the five priority questions below. They record their answers in the “D Decide” and “E Document” rows of the metadata audit.
+
+### 18–38 min · Group work
+
+Give groups these five questions. Ask them to record answers in the “D Decide” and “E Document” rows of the [metadata audit](../hands-on/metadata-audit.qmd).
 
 ::: {.schritte}
 
@@ -37,3 +59,23 @@ Give groups these five questions. Ask them to record answers in the “Decision�
 5. Why?
 
 :::
+
+- After about 12 minutes, give a time reminder. Groups should then be at question 4.
+- Visit each group. Ask about consequences, not about the correct term. Use the [facilitation questions](facilitation.qmd).
+- Ask each group to record at least one decision and its rationale.
+
+### 38–50 min · Whole-group discussion
+
+- Ask each group to share one decision and its rationale. Record the decisions in the four columns of the flip chart.
+- Compare two decisions that differ. Which reasons and conditions explain the difference?
+- With more than four groups, choose a shorter format (see [Discussion with many groups](facilitation.qmd#many-groups)).
+
+### 50–57 min · Transfer activity
+
+- Ask participants to complete the [transfer card](../after/transfer.qmd) individually.
+- Invite two people to share a response. Sharing is voluntary.
+
+### 57–60 min · Closing
+
+- Summarize the key message. Metadata reflects decisions. The aim is a reflective practice that considers context and makes the reasoning behind each decision clear.
+- Point participants to the [handbook (in German)](https://maehr.github.io/diskriminierungsfreie-metadaten/), the [workshop tools](../tools/index.qmd), and this website.

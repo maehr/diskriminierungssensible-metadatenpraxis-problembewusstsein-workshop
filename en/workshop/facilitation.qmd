@@ -70,6 +70,18 @@ Discussions about discrimination can become personal. The [content note](content
 **Time runs short.**
 : List open questions where everyone can see them. Refer participants to the handbook and the transfer activity.
 
+## Discussion with many groups {#many-groups}
+
+The agendas assume up to four groups. With more groups, the whole-group discussion is too short for every group to present. Choose a format based on the number of groups:
+
+| Groups    | Whole-group discussion                                                                                                                                                    |
+| :-------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Up to 4   | Each group presents one finding and one decision (60 minutes: about 2 minutes each; 75 minutes: 2 to 3 minutes each; 90 minutes: at most 3 minutes each, with questions). |
+| 5 to 6    | Each group names one decision in one minute. Record the decisions in the four columns of the flip chart. Discuss one or two contrasts in more depth.                      |
+| 7 or more | Gallery walk: groups post their worksheets and spend five minutes reading the other results. Then discuss two or three contrasting cases.                                 |
+
+As an alternative to a gallery walk, groups can write their decision on a card. Choose two or three cases from the cards for the whole-group discussion. With about 30 or more participants, a second facilitator is helpful.
+
 ## Transfer and closing prompts
 
 - What problematic or potentially problematic aspect did you identify?
@@ -78,3 +90,5 @@ Discussions about discrimination can become personal. The [content note](content
 - Who should participate in the decision?
 - Name one thing you will check in data or metadata in the future.
 - Name one thing your project or institution should discuss.
+
+At the end, ask for feedback on this resource by email to <moritz.maehr@gmail.com> or through the [feedback and contributions](../oer/feedback.qmd) page. Your own feedback as a facilitator is welcome too.

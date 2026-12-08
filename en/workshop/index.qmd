@@ -20,19 +20,42 @@ Participants can attend without prior knowledge of discrimination-sensitive data
 
 ## Learning objectives
 
+A workshop of 60 to 90 minutes cannot reach every objective in the same depth. This resource therefore separates three core learning objectives from further learning objectives.
+
+### Core learning objectives
+
 By the end of the workshop, participants can:
 
 ::: {.schritte}
 
-1. Explain why data and metadata are never neutral.
-2. Identify forms of discrimination, bias, and intersectional effects in examples.
-3. Examine existing metadata for provenance, context, description, and sensitive content.
-4. Discuss how names, categories, omissions, and modeling decisions might affect people.
-5. Propose and justify ways to address problematic metadata.
-6. Consider who should participate in metadata decisions.
-7. Identify at least one concrete implication for their research or institutional practice.
+1. Identify problematic decisions in metadata.
+2. Analyze possible effects and the conditions of the context.
+3. Propose an option for action that they can justify and document.
 
 :::
+
+Each core objective builds on the one before it. Groups practice them with the [metadata audit](../hands-on/metadata-audit.qmd). The [transfer card](../after/transfer.qmd) applies them to participants’ own work.
+
+| Core objective | In the metadata audit                   | On the transfer card                                              |
+| :------------- | :-------------------------------------- | :---------------------------------------------------------------- |
+| 1. Identify    | A Observe, B Question                   | Question 1: What will I check in the future?                      |
+| 2. Analyze     | C Contextualize, D Decide (sensitivity) | Question 2: What should we discuss in our project or institution? |
+| 3. Propose     | D Decide, E Document                    | Question 3: What change would I like to try?                      |
+
+### Further learning objectives
+
+Depending on the workshop length and their prior knowledge, participants can also reach these objectives. They come from the specification of this resource. The core objectives include objectives 3 to 5 of the specification: examine metadata, discuss effects, and propose options.
+
+- Explain why data and metadata are never neutral.
+- Identify forms of discrimination, bias, and intersectional effects in examples.
+- Consider who should participate in metadata decisions.
+- Identify at least one concrete implication for their research or institutional practice.
+
+| Length     | Focus                                                                                     |
+| :--------- | :---------------------------------------------------------------------------------------- |
+| 60 minutes | The three core objectives and the implication for participants’ own work                  |
+| 75 minutes | Also forms of discrimination and bias, using the examples in the presentation             |
+| 90 minutes | Also who should participate in decisions, during the practical work and the presentations |
 
 ## Key message
 

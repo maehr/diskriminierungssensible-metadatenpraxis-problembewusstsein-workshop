@@ -26,7 +26,7 @@ format:
 
 ![The “Knie Völkerschau” record in the Royal Danish Library’s Digital Collections (screenshot).](../../slides/images/kb-dk-object488811.png){fig-alt="The Royal Danish Library’s Digital Collections show the “Knie Völkerschau” lithograph on the left and its catalog record on the right." width="100%"}
 
-The record includes the following fields. English translations of the original values appear in parentheses.
+The record includes the following fields (excerpt, original Danish values, as of October 7, 2026). English translations of the original values appear in parentheses. In the screenshot, the field names are slightly offset from their values. The table follows the original record.
 
 ::: {.datensatz}
 
@@ -35,7 +35,8 @@ The record includes the following fields. English translations of the original v
 | Title         | Knie Völkerschau                                                                                                                                                                                             |
 | Resource type | Plakat (poster)                                                                                                                                                                                              |
 | Date created  | 1969?                                                                                                                                                                                                        |
-| Topic         | PL000012.tif                                                                                                                                                                                                 |
+| Topic         | (empty)                                                                                                                                                                                                      |
+| Id            | PL000012.tif                                                                                                                                                                                                 |
 | Comment       | Litografi, flerfarvet tryk : mål: 500 x 350 mm; flerfarvet tegning af tre håndværkere ved arbejdet (lithograph, multicolor print, dimensions 500 × 350 mm; multicolor drawing of three craftspeople at work) |
 | Is part of    | Billeder / Særudgivelser / Cirkus / Plakater (pictures / special publications / circus / posters)                                                                                                            |
 

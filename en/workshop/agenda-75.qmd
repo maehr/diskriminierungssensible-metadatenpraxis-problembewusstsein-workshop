@@ -35,6 +35,7 @@ The 75-minute agenda is the standard format. The [60-minute](agenda-60.qmd) and 
 ### 20–25 min · Introduce the metadata audit
 
 - Explain the five steps of the [metadata audit](../hands-on/metadata-audit.qmd): observe, question, contextualize, decide, and document.
+- Show that each step has one row on the worksheet. Intersectionality has no row of its own. It is a cross-cutting question in steps A, C, and D.
 - [Form groups](preparation.qmd#forming-groups).
 - Ask groups with participant examples to choose one. Give other groups a [case card](../hands-on/case-studies/index.qmd).
 
@@ -47,7 +48,7 @@ The 75-minute agenda is the standard format. The [60-minute](agenda-60.qmd) and 
 
 ### 50–65 min · Whole-group discussion
 
-- Give each group two to three minutes to present one finding and one decision.
+- Give each group two to three minutes to present one finding and one decision. With more than four groups, choose a shorter format (see [Discussion with many groups](facilitation.qmd#many-groups)).
 - Record decisions in four columns on a flip chart: **Change**, **Add**, **Keep**, and **Protect**.
 - Ask where groups made different decisions about similar problems. Which reasons and conditions explain the differences?
 - Make clear that several justified options can coexist.

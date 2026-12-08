@@ -14,7 +14,7 @@ Use the checklists when you put decisions into practice during the 90-minute wor
 
 **When to use it:** Review metadata that others created before you adopt or reuse it.
 
-**In the audit:** Step B (Question) and the “Origin” and “Selection” rows.
+**In the audit:** Step A (Observe: selection) and step B (Question: origin).
 
 [Handbook section 2.1, Original description and reuse (in German)](https://maehr.github.io/diskriminierungsfreie-metadaten/#sec-21-primärerschliessung-vs.-nachnutzung)
 
@@ -24,7 +24,7 @@ Use the checklists when you put decisions into practice during the 90-minute wor
 
 **When to use it:** Document the data or descriptions you took from other sources and the changes you made.
 
-**In the audit:** Step B (Question) and the “Documentation” row.
+**In the audit:** Step B (Question: origin) and step E (Document).
 
 [Handbook reuse checklist in section 2.1 (in German)](https://maehr.github.io/diskriminierungsfreie-metadaten/#sec-21-primärerschliessung-vs.-nachnutzung)
 
@@ -34,7 +34,7 @@ Use the checklists when you put decisions into practice during the 90-minute wor
 
 **When to use it:** Add the historical, social, and institutional context people need to understand a record.
 
-**In the audit:** Step C (Contextualize) and the “Context” and “Perspectives” rows.
+**In the audit:** Step C (Contextualize: context, perspectives).
 
 [Handbook section 2.2, Contextualizing sources (in German)](https://maehr.github.io/diskriminierungsfreie-metadaten/#sec-22-kontextualisierung-der-quellen)
 
@@ -44,7 +44,7 @@ Use the checklists when you put decisions into practice during the 90-minute wor
 
 **When to use it:** Write or revise titles, descriptions, and subject headings.
 
-**In the audit:** Step D (Decide) and the “Language” and “Intersectionality” rows.
+**In the audit:** Step A (Observe: language) and step D (Decide), with the intersectional questions that run across the steps.
 
 [Handbook section 3.2, Description and subject indexing (in German)](https://maehr.github.io/diskriminierungsfreie-metadaten/#sec-32-beschreibung-und-verschlagwortung)
 
@@ -54,7 +54,7 @@ Use the checklists when you put decisions into practice during the 90-minute wor
 
 **When to use it:** Decide how to publish material that could harm people or communities. Options include adding context or a content note, changing the presentation, providing different levels of access, and reducing sensitive information. Document the decision.
 
-**In the audit:** Step D (Decide) and the “Sensitivity” and “Decision” rows.
+**In the audit:** Step D (Decide: sensitivity, decision).
 
 [Handbook section 5.2, Working with sensitive and discriminatory content (in German)](https://maehr.github.io/diskriminierungsfreie-metadaten/#sec-52-umgang-mit-sensiblen-und-diskriminierenden-inhalten)
 

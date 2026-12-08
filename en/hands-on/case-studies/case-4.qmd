@@ -45,6 +45,14 @@ The documentation states (June 2026):
 
 English translation: As a rule, only one designation of sex or gender is recorded. A designation that differs from the coded form, such as intersex, may be entered as free text in the “Historical or biographical information” field if the person’s work reflects that information or it is part of the public presentation.
 
+The documentation adds:
+
+> Sollte es in einem solchen Fall passend und von der Person erwünscht sein, darf sowohl der Code für weiblich als auch für männlich erfasst werden.
+
+English translation: If this is appropriate in such a case and the person wishes it, both the code for female and the code for male may be recorded.
+
+The field is optional and repeatable in person records.
+
 Original documentation: [German National Library (in German)](https://sta.dnb.de/doc/GND-DF-PERSON-GESCHLECHT).
 
 ## Context

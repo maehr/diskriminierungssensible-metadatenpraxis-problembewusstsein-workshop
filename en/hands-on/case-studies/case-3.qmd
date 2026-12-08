@@ -28,9 +28,9 @@ format:
 
 ![The “country” property of the Wikidata item “Crimea” (Q7835), as shown in the screenshot.](../../slides/images/wikidata-q7835-2.png){fig-alt="The country statements include Ukraine from 1991 (de jure), Russia from 2014 (de facto), the Soviet Union, the Russian Empire, and the Crimean Khanate." width="100%"}
 
-![The file “Map of the Crimea.png” on Wikimedia Commons (screenshot).](../../slides/images/commons-map-of-the-crimea.png){fig-alt="A Wikimedia Commons map of the Crimean peninsula shows cities, roads, and borders." width="100%"}
+![The file “Map of the Crimea.png” on Wikimedia Commons (screenshot). Map: Maximilian Dörrbecker (Chumwa), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).](../../slides/images/commons-map-of-the-crimea.png){fig-alt="A Wikimedia Commons map of the Crimean peninsula shows cities, roads, and borders." width="100%"}
 
-In the screenshot, Wikidata describes Crimea as “disputed between Ukraine (de jure) and Russia (de facto).” The “country” property lists several statements: Ukraine from 1991 (de jure), Russia from 2014 (de facto), the Soviet Union, the Russian Empire, and the Crimean Khanate.
+The English description of the Wikidata item reads “Eastern European peninsula, in the Black Sea and Sea of Azov, disputed between Ukraine (de jure) and Russia (de facto).” The German description reads only “Halbinsel im nördlichen Schwarzen Meer” (peninsula in the northern Black Sea) (as of October 7, 2026). The “country” property lists several statements: Ukraine from 1991 (de jure), Russia from 2014 (de facto), the Soviet Union, the Russian Empire, and the Crimean Khanate.
 
 Original data: [Wikidata item Q7835](https://www.wikidata.org/wiki/Q7835) and [map on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Map_of_the_Crimea.png).
 

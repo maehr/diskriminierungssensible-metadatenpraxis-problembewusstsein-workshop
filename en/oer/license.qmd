@@ -25,6 +25,21 @@ The configuration, workflows, and scripts use the [GNU Affero General Public Lic
 
 The case cards and slides include screenshots of catalog, archive, and authority records. The OER license excludes those screenshots and the objects they depict. The respective institutions and rights holders retain their rights. Check the rights before reusing screenshots outside this resource.
 
+## Screenshot credits
+
+| Screenshot                       | Source                                                                                                                        | Rights statement of the source                                  | Used in                     |
+| :------------------------------- | :---------------------------------------------------------------------------------------------------------------------------- | :-------------------------------------------------------------- | :-------------------------- |
+| “Knie Völkerschau” poster        | [Royal Danish Library (Det Kgl. Bibliotek)](https://digitalesamlinger.kb.dk/images/billed/2010/okt/billeder/object488811/en/) | Protected by copyright                                          | Slide 2, case 1, video      |
+| Crimea (Q7835)                   | [Wikidata](https://www.wikidata.org/wiki/Q7835)                                                                               | Data CC0                                                        | Slides 5–6, case 3, video   |
+| “Map of the Crimea.png”          | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Map_of_the_Crimea.png), Maximilian Dörrbecker (Chumwa)            | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) | Slide 7, case 3, video      |
+| BSL 1001 G 1.1.13.2              | [Basel-Stadt State Archives](https://dls.staatsarchiv.bs.ch/records/439319)                                                   | “StABS-gemeinfrei” (StABS public domain)                        | Slide 11, case 5, video     |
+| BSL 1001 N 2.13                  | [Basel-Stadt State Archives](https://dls.staatsarchiv.bs.ch/records/1007281)                                                  | Catalog entry without an image                                  | Slide 12, case 2, video     |
+| Index des personnes              | [Élites suisses](https://elitessuisses.unil.ch/indexPersonnes.php), University of Lausanne                                    | Not stated                                                      | Slide 15, case 4, video     |
+| “Geschlecht” (gender) data field | [German National Library](https://sta.dnb.de/doc/GND-DF-PERSON-GESCHLECHT)                                                    | Not stated                                                      | Slides 18–19, case 4, video |
+| Genocide memorial, Ejmiacin      | [Bildindex](https://www.bildindex.de/document/obj20544407), Bildarchiv Foto Marburg                                           | Not checked                                                     | Slide 22, video             |
+
+Rights last checked: October 7, 2026.
+
 ## Attribution
 
 You can credit the English edition as follows:

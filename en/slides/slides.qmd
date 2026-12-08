@@ -103,7 +103,7 @@ Data are not neutral
 ![](images/commons-map-of-the-crimea.png){.shot-img fig-alt="Wikimedia Commons file “Map of the Crimea.png” shows the peninsula with cities, roads, and borders."}
 
 ::: {.source}
-[commons.wikimedia.org/wiki/File:Map_of_the_Crimea.png](https://commons.wikimedia.org/wiki/File:Map_of_the_Crimea.png)
+[commons.wikimedia.org/wiki/File:Map_of_the_Crimea.png](https://commons.wikimedia.org/wiki/File:Map_of_the_Crimea.png) · Map: Maximilian Dörrbecker (Chumwa), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)
 :::
 
 ## The Crimea example {#the-crimea-example .bias}

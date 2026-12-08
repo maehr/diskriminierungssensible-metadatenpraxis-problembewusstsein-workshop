@@ -1,11 +1,11 @@
-Analyze the material in five steps. Record your findings on the metadata audit worksheet.
+Analyze the material in five steps. Record your findings on the metadata audit worksheet. It has one row for each step.
 
 ::: {.schritte}
 
-A) **Observe:** What does the record describe? What information is missing? Which categories or terms stand out? What seems self-evident or neutral?
-B) **Question:** Who created the metadata, when, and for what purpose? Which institutional decisions or standards shaped the record? Where are there uncertainties or gaps?
-C) **Contextualize:** Under what conditions did people create the source? Who describes whom? Whose perspectives are missing?
-D) **Decide:** What should you keep, add, change, or protect?
-E) **Document:** Record at least one decision. What would you change, add, keep, or protect? Why? Who should help make this decision? How should you document it?
+A) **Observe** (selection, language): What does the record describe? What is missing? Which categories or terms stand out? What seems self-evident or neutral? What disappears between categories?
+B) **Question** (origin): Who created or adopted the metadata, when, and for what purpose? Which institutional decisions or standards shaped the record? Where are there uncertainties or gaps?
+C) **Contextualize** (context, perspectives): Under what conditions did people create the source? Who describes whom? Whose perspectives are missing? Whose experience falls between the categories?
+D) **Decide** (sensitivity, decision): What harm could publication or reuse cause? What should you keep, add, change, or protect? Does the decision affect people who face multiple forms of discrimination differently?
+E) **Document** (documentation, participation): Record at least one decision. What would you change, add, keep, or protect? Why? Who should help make this decision? How should you document it?
 
 :::
