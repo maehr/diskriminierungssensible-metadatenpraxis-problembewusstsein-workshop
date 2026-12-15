@@ -10,9 +10,9 @@ dependencies = []
 
 [dependency-groups]
 dev = [
-    "commitizen==4.19.1",
-    "ruff==0.16.10",
-    "ty==0.0.84",
+    "commitizen==4.20.1",
+    "ruff==0.17.7",
+    "ty==1.4.0",
 ]
 
 [tool.uv]
